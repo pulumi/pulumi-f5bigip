@@ -152,11 +152,9 @@ namespace Pulumi.F5BigIP.Ltm
     ///     {
     ///         node1.Name,
     ///         node2.Name,
-    ///     }.ToDictionary(item =&gt; {
-    ///         var entry = item.Value;
+    ///     }.ToDictionary(entry =&gt; {
     ///         return entry;
-    ///     }, item =&gt; {
-    ///         var entry = item.Value;
+    ///     }, entry =&gt; {
     ///         return entry;
     ///     }).Select(pair =&gt; new { pair.Key, pair.Value }))
     ///     {
