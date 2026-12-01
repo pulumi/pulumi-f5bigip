@@ -104,6 +104,7 @@ namespace Pulumi.F5BigIP.Ltm
         /// If you want to publish the policy else it will be deployed in Drafts mode. This attribute is deprecated and will be removed in a future release.
         /// </summary>
         [Output("publishedCopy")]
+        [Obsolete(@"This attribute is not required anymore because the resource automatically publishes the policy, for that reason this field is deprecated and will be removed in a future release.")]
         public Output<string?> PublishedCopy { get; private set; } = null!;
 
         /// <summary>
@@ -198,6 +199,7 @@ namespace Pulumi.F5BigIP.Ltm
         /// If you want to publish the policy else it will be deployed in Drafts mode. This attribute is deprecated and will be removed in a future release.
         /// </summary>
         [Input("publishedCopy")]
+        [Obsolete(@"This attribute is not required anymore because the resource automatically publishes the policy, for that reason this field is deprecated and will be removed in a future release.")]
         public Input<string>? PublishedCopy { get; set; }
 
         [Input("requires")]
@@ -266,6 +268,7 @@ namespace Pulumi.F5BigIP.Ltm
         /// If you want to publish the policy else it will be deployed in Drafts mode. This attribute is deprecated and will be removed in a future release.
         /// </summary>
         [Input("publishedCopy")]
+        [Obsolete(@"This attribute is not required anymore because the resource automatically publishes the policy, for that reason this field is deprecated and will be removed in a future release.")]
         public Input<string>? PublishedCopy { get; set; }
 
         [Input("requires")]

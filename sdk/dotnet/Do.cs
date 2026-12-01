@@ -102,6 +102,7 @@ namespace Pulumi.F5BigIP
         /// unique identifier for DO resource
         /// </summary>
         [Output("tenantName")]
+        [Obsolete(@"this attribute is no longer in use")]
         public Output<string?> TenantName { get; private set; } = null!;
 
         /// <summary>
@@ -233,6 +234,7 @@ namespace Pulumi.F5BigIP
         /// unique identifier for DO resource
         /// </summary>
         [Input("tenantName")]
+        [Obsolete(@"this attribute is no longer in use")]
         public Input<string>? TenantName { get; set; }
 
         /// <summary>
@@ -321,6 +323,7 @@ namespace Pulumi.F5BigIP
         /// unique identifier for DO resource
         /// </summary>
         [Input("tenantName")]
+        [Obsolete(@"this attribute is no longer in use")]
         public Input<string>? TenantName { get; set; }
 
         /// <summary>
