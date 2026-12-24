@@ -24,18 +24,18 @@ __all__ = [
 ]
 
 class GetWafEntityParameterUrlArgsDict(TypedDict):
-    method: _builtins.str
-    name: _builtins.str
-    protocol: _builtins.str
-    type: _builtins.str
+    method: pulumi.Input[_builtins.str]
+    name: pulumi.Input[_builtins.str]
+    protocol: pulumi.Input[_builtins.str]
+    type: pulumi.Input[_builtins.str]
 
 @pulumi.input_type
 class GetWafEntityParameterUrlArgs:
     def __init__(__self__, *,
-                 method: _builtins.str,
-                 name: _builtins.str,
-                 protocol: _builtins.str,
-                 type: _builtins.str):
+                 method: pulumi.Input[_builtins.str],
+                 name: pulumi.Input[_builtins.str],
+                 protocol: pulumi.Input[_builtins.str],
+                 type: pulumi.Input[_builtins.str]):
         pulumi.set(__self__, "method", method)
         pulumi.set(__self__, "name", name)
         pulumi.set(__self__, "protocol", protocol)
@@ -43,55 +43,55 @@ class GetWafEntityParameterUrlArgs:
 
     @_builtins.property
     @pulumi.getter
-    def method(self) -> _builtins.str:
+    def method(self) -> pulumi.Input[_builtins.str]:
         return pulumi.get(self, "method")
 
     @method.setter
-    def method(self, value: _builtins.str):
+    def method(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "method", value)
 
     @_builtins.property
     @pulumi.getter
-    def name(self) -> _builtins.str:
+    def name(self) -> pulumi.Input[_builtins.str]:
         return pulumi.get(self, "name")
 
     @name.setter
-    def name(self, value: _builtins.str):
+    def name(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "name", value)
 
     @_builtins.property
     @pulumi.getter
-    def protocol(self) -> _builtins.str:
+    def protocol(self) -> pulumi.Input[_builtins.str]:
         return pulumi.get(self, "protocol")
 
     @protocol.setter
-    def protocol(self, value: _builtins.str):
+    def protocol(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "protocol", value)
 
     @_builtins.property
     @pulumi.getter
-    def type(self) -> _builtins.str:
+    def type(self) -> pulumi.Input[_builtins.str]:
         return pulumi.get(self, "type")
 
     @type.setter
-    def type(self, value: _builtins.str):
+    def type(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "type", value)
 
 
 class GetWafEntityUrlCrossOriginRequestsEnforcementArgsDict(TypedDict):
-    origin_name: _builtins.str
+    origin_name: pulumi.Input[_builtins.str]
     """
     Specifies the name of the origin with which you want to share your data.
     """
-    origin_port: _builtins.str
+    origin_port: pulumi.Input[_builtins.str]
     """
     Specifies the port that other web applications are allowed to use to request data from your web application.
     """
-    origin_protocol: _builtins.str
+    origin_protocol: pulumi.Input[_builtins.str]
     """
     Specifies the protocol that other web applications are allowed to use to request data from your web application.
     """
-    include_subdomains: NotRequired[_builtins.bool]
+    include_subdomains: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     Determines whether the subdomains are allowed to receive data from the web application.
     """
@@ -99,15 +99,15 @@ class GetWafEntityUrlCrossOriginRequestsEnforcementArgsDict(TypedDict):
 @pulumi.input_type
 class GetWafEntityUrlCrossOriginRequestsEnforcementArgs:
     def __init__(__self__, *,
-                 origin_name: _builtins.str,
-                 origin_port: _builtins.str,
-                 origin_protocol: _builtins.str,
-                 include_subdomains: Optional[_builtins.bool] = None):
+                 origin_name: pulumi.Input[_builtins.str],
+                 origin_port: pulumi.Input[_builtins.str],
+                 origin_protocol: pulumi.Input[_builtins.str],
+                 include_subdomains: pulumi.Input[Optional[_builtins.bool]] = None):
         """
-        :param _builtins.str origin_name: Specifies the name of the origin with which you want to share your data.
-        :param _builtins.str origin_port: Specifies the port that other web applications are allowed to use to request data from your web application.
-        :param _builtins.str origin_protocol: Specifies the protocol that other web applications are allowed to use to request data from your web application.
-        :param _builtins.bool include_subdomains: Determines whether the subdomains are allowed to receive data from the web application.
+        :param pulumi.Input[_builtins.str] origin_name: Specifies the name of the origin with which you want to share your data.
+        :param pulumi.Input[_builtins.str] origin_port: Specifies the port that other web applications are allowed to use to request data from your web application.
+        :param pulumi.Input[_builtins.str] origin_protocol: Specifies the protocol that other web applications are allowed to use to request data from your web application.
+        :param pulumi.Input[_builtins.bool] include_subdomains: Determines whether the subdomains are allowed to receive data from the web application.
         """
         pulumi.set(__self__, "origin_name", origin_name)
         pulumi.set(__self__, "origin_port", origin_port)
@@ -117,59 +117,59 @@ class GetWafEntityUrlCrossOriginRequestsEnforcementArgs:
 
     @_builtins.property
     @pulumi.getter(name="originName")
-    def origin_name(self) -> _builtins.str:
+    def origin_name(self) -> pulumi.Input[_builtins.str]:
         """
         Specifies the name of the origin with which you want to share your data.
         """
         return pulumi.get(self, "origin_name")
 
     @origin_name.setter
-    def origin_name(self, value: _builtins.str):
+    def origin_name(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "origin_name", value)
 
     @_builtins.property
     @pulumi.getter(name="originPort")
-    def origin_port(self) -> _builtins.str:
+    def origin_port(self) -> pulumi.Input[_builtins.str]:
         """
         Specifies the port that other web applications are allowed to use to request data from your web application.
         """
         return pulumi.get(self, "origin_port")
 
     @origin_port.setter
-    def origin_port(self, value: _builtins.str):
+    def origin_port(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "origin_port", value)
 
     @_builtins.property
     @pulumi.getter(name="originProtocol")
-    def origin_protocol(self) -> _builtins.str:
+    def origin_protocol(self) -> pulumi.Input[_builtins.str]:
         """
         Specifies the protocol that other web applications are allowed to use to request data from your web application.
         """
         return pulumi.get(self, "origin_protocol")
 
     @origin_protocol.setter
-    def origin_protocol(self, value: _builtins.str):
+    def origin_protocol(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "origin_protocol", value)
 
     @_builtins.property
     @pulumi.getter(name="includeSubdomains")
-    def include_subdomains(self) -> Optional[_builtins.bool]:
+    def include_subdomains(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         Determines whether the subdomains are allowed to receive data from the web application.
         """
         return pulumi.get(self, "include_subdomains")
 
     @include_subdomains.setter
-    def include_subdomains(self, value: Optional[_builtins.bool]):
+    def include_subdomains(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "include_subdomains", value)
 
 
 class GetWafEntityUrlMethodOverrideArgsDict(TypedDict):
-    allow: _builtins.bool
+    allow: pulumi.Input[_builtins.bool]
     """
     Specifies that the system allows or disallows a method for this URL
     """
-    method: _builtins.str
+    method: pulumi.Input[_builtins.str]
     """
     Specifies an HTTP method.
     """
@@ -177,37 +177,37 @@ class GetWafEntityUrlMethodOverrideArgsDict(TypedDict):
 @pulumi.input_type
 class GetWafEntityUrlMethodOverrideArgs:
     def __init__(__self__, *,
-                 allow: _builtins.bool,
-                 method: _builtins.str):
+                 allow: pulumi.Input[_builtins.bool],
+                 method: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.bool allow: Specifies that the system allows or disallows a method for this URL
-        :param _builtins.str method: Specifies an HTTP method.
+        :param pulumi.Input[_builtins.bool] allow: Specifies that the system allows or disallows a method for this URL
+        :param pulumi.Input[_builtins.str] method: Specifies an HTTP method.
         """
         pulumi.set(__self__, "allow", allow)
         pulumi.set(__self__, "method", method)
 
     @_builtins.property
     @pulumi.getter
-    def allow(self) -> _builtins.bool:
+    def allow(self) -> pulumi.Input[_builtins.bool]:
         """
         Specifies that the system allows or disallows a method for this URL
         """
         return pulumi.get(self, "allow")
 
     @allow.setter
-    def allow(self, value: _builtins.bool):
+    def allow(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "allow", value)
 
     @_builtins.property
     @pulumi.getter
-    def method(self) -> _builtins.str:
+    def method(self) -> pulumi.Input[_builtins.str]:
         """
         Specifies an HTTP method.
         """
         return pulumi.get(self, "method")
 
     @method.setter
-    def method(self, value: _builtins.str):
+    def method(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "method", value)
 
 

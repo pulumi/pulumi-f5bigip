@@ -3623,19 +3623,19 @@ class SnatOriginArgs:
 
 
 class GetDataGroupRecordArgsDict(TypedDict):
-    name: _builtins.str
+    name: pulumi.Input[_builtins.str]
     """
     Name of the datagroup
     """
-    data: NotRequired[_builtins.str]
+    data: NotRequired[pulumi.Input[Optional[_builtins.str]]]
 
 @pulumi.input_type
 class GetDataGroupRecordArgs:
     def __init__(__self__, *,
-                 name: _builtins.str,
-                 data: Optional[_builtins.str] = None):
+                 name: pulumi.Input[_builtins.str],
+                 data: pulumi.Input[Optional[_builtins.str]] = None):
         """
-        :param _builtins.str name: Name of the datagroup
+        :param pulumi.Input[_builtins.str] name: Name of the datagroup
         """
         pulumi.set(__self__, "name", name)
         if data is not None:
@@ -3643,44 +3643,44 @@ class GetDataGroupRecordArgs:
 
     @_builtins.property
     @pulumi.getter
-    def name(self) -> _builtins.str:
+    def name(self) -> pulumi.Input[_builtins.str]:
         """
         Name of the datagroup
         """
         return pulumi.get(self, "name")
 
     @name.setter
-    def name(self, value: _builtins.str):
+    def name(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "name", value)
 
     @_builtins.property
     @pulumi.getter
-    def data(self) -> Optional[_builtins.str]:
+    def data(self) -> pulumi.Input[Optional[_builtins.str]]:
         return pulumi.get(self, "data")
 
     @data.setter
-    def data(self, value: Optional[_builtins.str]):
+    def data(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "data", value)
 
 
 class GetNodeFqdnArgsDict(TypedDict):
-    autopopulate: _builtins.str
+    autopopulate: pulumi.Input[_builtins.str]
     """
     Specifies if the node should scale to the IP address set returned by DNS.
     """
-    downinterval: _builtins.int
+    downinterval: pulumi.Input[_builtins.int]
     """
     The number of attempts to resolve a domain name.
     """
-    interval: _builtins.str
+    interval: pulumi.Input[_builtins.str]
     """
     The amount of time before sending the next DNS query.
     """
-    address_family: NotRequired[_builtins.str]
+    address_family: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     The FQDN node's address family.
     """
-    name: NotRequired[_builtins.str]
+    name: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Name of the node.
     """
@@ -3688,17 +3688,17 @@ class GetNodeFqdnArgsDict(TypedDict):
 @pulumi.input_type
 class GetNodeFqdnArgs:
     def __init__(__self__, *,
-                 autopopulate: _builtins.str,
-                 downinterval: _builtins.int,
-                 interval: _builtins.str,
-                 address_family: Optional[_builtins.str] = None,
-                 name: Optional[_builtins.str] = None):
+                 autopopulate: pulumi.Input[_builtins.str],
+                 downinterval: pulumi.Input[_builtins.int],
+                 interval: pulumi.Input[_builtins.str],
+                 address_family: pulumi.Input[Optional[_builtins.str]] = None,
+                 name: pulumi.Input[Optional[_builtins.str]] = None):
         """
-        :param _builtins.str autopopulate: Specifies if the node should scale to the IP address set returned by DNS.
-        :param _builtins.int downinterval: The number of attempts to resolve a domain name.
-        :param _builtins.str interval: The amount of time before sending the next DNS query.
-        :param _builtins.str address_family: The FQDN node's address family.
-        :param _builtins.str name: Name of the node.
+        :param pulumi.Input[_builtins.str] autopopulate: Specifies if the node should scale to the IP address set returned by DNS.
+        :param pulumi.Input[_builtins.int] downinterval: The number of attempts to resolve a domain name.
+        :param pulumi.Input[_builtins.str] interval: The amount of time before sending the next DNS query.
+        :param pulumi.Input[_builtins.str] address_family: The FQDN node's address family.
+        :param pulumi.Input[_builtins.str] name: Name of the node.
         """
         pulumi.set(__self__, "autopopulate", autopopulate)
         pulumi.set(__self__, "downinterval", downinterval)
@@ -3710,81 +3710,81 @@ class GetNodeFqdnArgs:
 
     @_builtins.property
     @pulumi.getter
-    def autopopulate(self) -> _builtins.str:
+    def autopopulate(self) -> pulumi.Input[_builtins.str]:
         """
         Specifies if the node should scale to the IP address set returned by DNS.
         """
         return pulumi.get(self, "autopopulate")
 
     @autopopulate.setter
-    def autopopulate(self, value: _builtins.str):
+    def autopopulate(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "autopopulate", value)
 
     @_builtins.property
     @pulumi.getter
-    def downinterval(self) -> _builtins.int:
+    def downinterval(self) -> pulumi.Input[_builtins.int]:
         """
         The number of attempts to resolve a domain name.
         """
         return pulumi.get(self, "downinterval")
 
     @downinterval.setter
-    def downinterval(self, value: _builtins.int):
+    def downinterval(self, value: pulumi.Input[_builtins.int]):
         pulumi.set(self, "downinterval", value)
 
     @_builtins.property
     @pulumi.getter
-    def interval(self) -> _builtins.str:
+    def interval(self) -> pulumi.Input[_builtins.str]:
         """
         The amount of time before sending the next DNS query.
         """
         return pulumi.get(self, "interval")
 
     @interval.setter
-    def interval(self, value: _builtins.str):
+    def interval(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "interval", value)
 
     @_builtins.property
     @pulumi.getter(name="addressFamily")
-    def address_family(self) -> Optional[_builtins.str]:
+    def address_family(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         The FQDN node's address family.
         """
         return pulumi.get(self, "address_family")
 
     @address_family.setter
-    def address_family(self, value: Optional[_builtins.str]):
+    def address_family(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "address_family", value)
 
     @_builtins.property
     @pulumi.getter
-    def name(self) -> Optional[_builtins.str]:
+    def name(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Name of the node.
         """
         return pulumi.get(self, "name")
 
     @name.setter
-    def name(self, value: Optional[_builtins.str]):
+    def name(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "name", value)
 
 
 class GetPolicyRuleArgsDict(TypedDict):
-    name: _builtins.str
+    name: pulumi.Input[_builtins.str]
     """
     Name of the policy which includes partion ( /partition/policy-name )
     """
-    actions: NotRequired[Sequence['GetPolicyRuleActionArgsDict']]
-    conditions: NotRequired[Sequence['GetPolicyRuleConditionArgsDict']]
+    actions: NotRequired[pulumi.Input[Optional[Sequence[pulumi.Input['GetPolicyRuleActionArgsDict']]]]]
+    conditions: NotRequired[pulumi.Input[Optional[Sequence[pulumi.Input['GetPolicyRuleConditionArgsDict']]]]]
 
 @pulumi.input_type
 class GetPolicyRuleArgs:
     def __init__(__self__, *,
-                 name: _builtins.str,
-                 actions: Optional[Sequence['GetPolicyRuleActionArgs']] = None,
-                 conditions: Optional[Sequence['GetPolicyRuleConditionArgs']] = None):
+                 name: pulumi.Input[_builtins.str],
+                 actions: pulumi.Input[Optional[Sequence[pulumi.Input['GetPolicyRuleActionArgs']]]] = None,
+                 conditions: pulumi.Input[Optional[Sequence[pulumi.Input['GetPolicyRuleConditionArgs']]]] = None):
         """
-        :param _builtins.str name: Name of the policy which includes partion ( /partition/policy-name )
+        :param pulumi.Input[_builtins.str] name: Name of the policy which includes partion ( /partition/policy-name )
         """
         pulumi.set(__self__, "name", name)
         if actions is not None:
@@ -3794,248 +3794,248 @@ class GetPolicyRuleArgs:
 
     @_builtins.property
     @pulumi.getter
-    def name(self) -> _builtins.str:
+    def name(self) -> pulumi.Input[_builtins.str]:
         """
         Name of the policy which includes partion ( /partition/policy-name )
         """
         return pulumi.get(self, "name")
 
     @name.setter
-    def name(self, value: _builtins.str):
+    def name(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "name", value)
 
     @_builtins.property
     @pulumi.getter
-    def actions(self) -> Optional[Sequence['GetPolicyRuleActionArgs']]:
+    def actions(self) -> pulumi.Input[Optional[Sequence[pulumi.Input['GetPolicyRuleActionArgs']]]]:
         return pulumi.get(self, "actions")
 
     @actions.setter
-    def actions(self, value: Optional[Sequence['GetPolicyRuleActionArgs']]):
+    def actions(self, value: pulumi.Input[Optional[Sequence[pulumi.Input['GetPolicyRuleActionArgs']]]]):
         pulumi.set(self, "actions", value)
 
     @_builtins.property
     @pulumi.getter
-    def conditions(self) -> Optional[Sequence['GetPolicyRuleConditionArgs']]:
+    def conditions(self) -> pulumi.Input[Optional[Sequence[pulumi.Input['GetPolicyRuleConditionArgs']]]]:
         return pulumi.get(self, "conditions")
 
     @conditions.setter
-    def conditions(self, value: Optional[Sequence['GetPolicyRuleConditionArgs']]):
+    def conditions(self, value: pulumi.Input[Optional[Sequence[pulumi.Input['GetPolicyRuleConditionArgs']]]]):
         pulumi.set(self, "conditions", value)
 
 
 class GetPolicyRuleActionArgsDict(TypedDict):
-    app_service: _builtins.str
-    application: _builtins.str
-    asm: _builtins.bool
-    avr: _builtins.bool
-    cache: _builtins.bool
-    carp: _builtins.bool
-    category: _builtins.str
-    classify: _builtins.bool
-    clone_pool: _builtins.str
-    code: _builtins.int
-    compress: _builtins.bool
-    connection: _builtins.bool
-    content: _builtins.str
-    cookie_hash: _builtins.bool
-    cookie_insert: _builtins.bool
-    cookie_passive: _builtins.bool
-    cookie_rewrite: _builtins.bool
-    decompress: _builtins.bool
-    defer: _builtins.bool
-    destination_address: _builtins.bool
-    disable: _builtins.bool
-    domain: _builtins.str
-    enable: _builtins.bool
-    expiry: _builtins.str
-    expiry_secs: _builtins.int
-    expression: _builtins.str
-    extension: _builtins.str
-    facility: _builtins.str
-    from_profile: _builtins.str
-    hash: _builtins.bool
-    host: _builtins.str
-    http: _builtins.bool
-    http_basic_auth: _builtins.bool
-    http_cookie: _builtins.bool
-    http_header: _builtins.bool
-    http_referer: _builtins.bool
-    http_reply: _builtins.bool
-    http_set_cookie: _builtins.bool
-    http_uri: _builtins.bool
-    ifile: _builtins.str
-    insert: _builtins.bool
-    internal_virtual: _builtins.str
-    ip_address: _builtins.str
-    key: _builtins.str
-    l7dos: _builtins.bool
-    length: _builtins.int
-    location: _builtins.str
-    log: _builtins.bool
-    ltm_policy: _builtins.bool
-    member: _builtins.str
-    message: _builtins.str
-    netmask: _builtins.str
-    nexthop: _builtins.str
-    node: _builtins.str
-    offset: _builtins.int
-    path: _builtins.str
-    pem: _builtins.bool
-    persist: _builtins.bool
-    pin: _builtins.bool
-    policy: _builtins.str
-    pool: _builtins.str
-    port: _builtins.int
-    priority: _builtins.str
-    profile: _builtins.str
-    protocol: _builtins.str
-    query_string: _builtins.str
-    rateclass: _builtins.str
-    redirect: _builtins.bool
-    remove: _builtins.bool
-    replace: _builtins.bool
-    request: _builtins.bool
-    request_adapt: _builtins.bool
-    reset: _builtins.bool
-    response: _builtins.bool
-    response_adapt: _builtins.bool
-    scheme: _builtins.str
-    script: _builtins.str
-    select: _builtins.bool
-    server_ssl: _builtins.bool
-    set_variable: _builtins.bool
-    shutdown: _builtins.bool
-    snat: _builtins.str
-    snatpool: _builtins.str
-    source_address: _builtins.bool
-    ssl_client_hello: _builtins.bool
-    ssl_server_handshake: _builtins.bool
-    ssl_server_hello: _builtins.bool
-    ssl_session_id: _builtins.bool
-    status: _builtins.int
-    tcl: _builtins.bool
-    tcp_nagle: _builtins.bool
-    text: _builtins.str
-    timeout: _builtins.int
-    tm_name: _builtins.str
-    uie: _builtins.bool
-    universal: _builtins.bool
-    value: _builtins.str
-    virtual: _builtins.str
-    vlan: _builtins.str
-    vlan_id: _builtins.int
-    wam: _builtins.bool
-    write: _builtins.bool
-    forward: NotRequired[_builtins.bool]
-    http_host: NotRequired[_builtins.bool]
+    app_service: pulumi.Input[_builtins.str]
+    application: pulumi.Input[_builtins.str]
+    asm: pulumi.Input[_builtins.bool]
+    avr: pulumi.Input[_builtins.bool]
+    cache: pulumi.Input[_builtins.bool]
+    carp: pulumi.Input[_builtins.bool]
+    category: pulumi.Input[_builtins.str]
+    classify: pulumi.Input[_builtins.bool]
+    clone_pool: pulumi.Input[_builtins.str]
+    code: pulumi.Input[_builtins.int]
+    compress: pulumi.Input[_builtins.bool]
+    connection: pulumi.Input[_builtins.bool]
+    content: pulumi.Input[_builtins.str]
+    cookie_hash: pulumi.Input[_builtins.bool]
+    cookie_insert: pulumi.Input[_builtins.bool]
+    cookie_passive: pulumi.Input[_builtins.bool]
+    cookie_rewrite: pulumi.Input[_builtins.bool]
+    decompress: pulumi.Input[_builtins.bool]
+    defer: pulumi.Input[_builtins.bool]
+    destination_address: pulumi.Input[_builtins.bool]
+    disable: pulumi.Input[_builtins.bool]
+    domain: pulumi.Input[_builtins.str]
+    enable: pulumi.Input[_builtins.bool]
+    expiry: pulumi.Input[_builtins.str]
+    expiry_secs: pulumi.Input[_builtins.int]
+    expression: pulumi.Input[_builtins.str]
+    extension: pulumi.Input[_builtins.str]
+    facility: pulumi.Input[_builtins.str]
+    from_profile: pulumi.Input[_builtins.str]
+    hash: pulumi.Input[_builtins.bool]
+    host: pulumi.Input[_builtins.str]
+    http: pulumi.Input[_builtins.bool]
+    http_basic_auth: pulumi.Input[_builtins.bool]
+    http_cookie: pulumi.Input[_builtins.bool]
+    http_header: pulumi.Input[_builtins.bool]
+    http_referer: pulumi.Input[_builtins.bool]
+    http_reply: pulumi.Input[_builtins.bool]
+    http_set_cookie: pulumi.Input[_builtins.bool]
+    http_uri: pulumi.Input[_builtins.bool]
+    ifile: pulumi.Input[_builtins.str]
+    insert: pulumi.Input[_builtins.bool]
+    internal_virtual: pulumi.Input[_builtins.str]
+    ip_address: pulumi.Input[_builtins.str]
+    key: pulumi.Input[_builtins.str]
+    l7dos: pulumi.Input[_builtins.bool]
+    length: pulumi.Input[_builtins.int]
+    location: pulumi.Input[_builtins.str]
+    log: pulumi.Input[_builtins.bool]
+    ltm_policy: pulumi.Input[_builtins.bool]
+    member: pulumi.Input[_builtins.str]
+    message: pulumi.Input[_builtins.str]
+    netmask: pulumi.Input[_builtins.str]
+    nexthop: pulumi.Input[_builtins.str]
+    node: pulumi.Input[_builtins.str]
+    offset: pulumi.Input[_builtins.int]
+    path: pulumi.Input[_builtins.str]
+    pem: pulumi.Input[_builtins.bool]
+    persist: pulumi.Input[_builtins.bool]
+    pin: pulumi.Input[_builtins.bool]
+    policy: pulumi.Input[_builtins.str]
+    pool: pulumi.Input[_builtins.str]
+    port: pulumi.Input[_builtins.int]
+    priority: pulumi.Input[_builtins.str]
+    profile: pulumi.Input[_builtins.str]
+    protocol: pulumi.Input[_builtins.str]
+    query_string: pulumi.Input[_builtins.str]
+    rateclass: pulumi.Input[_builtins.str]
+    redirect: pulumi.Input[_builtins.bool]
+    remove: pulumi.Input[_builtins.bool]
+    replace: pulumi.Input[_builtins.bool]
+    request: pulumi.Input[_builtins.bool]
+    request_adapt: pulumi.Input[_builtins.bool]
+    reset: pulumi.Input[_builtins.bool]
+    response: pulumi.Input[_builtins.bool]
+    response_adapt: pulumi.Input[_builtins.bool]
+    scheme: pulumi.Input[_builtins.str]
+    script: pulumi.Input[_builtins.str]
+    select: pulumi.Input[_builtins.bool]
+    server_ssl: pulumi.Input[_builtins.bool]
+    set_variable: pulumi.Input[_builtins.bool]
+    shutdown: pulumi.Input[_builtins.bool]
+    snat: pulumi.Input[_builtins.str]
+    snatpool: pulumi.Input[_builtins.str]
+    source_address: pulumi.Input[_builtins.bool]
+    ssl_client_hello: pulumi.Input[_builtins.bool]
+    ssl_server_handshake: pulumi.Input[_builtins.bool]
+    ssl_server_hello: pulumi.Input[_builtins.bool]
+    ssl_session_id: pulumi.Input[_builtins.bool]
+    status: pulumi.Input[_builtins.int]
+    tcl: pulumi.Input[_builtins.bool]
+    tcp_nagle: pulumi.Input[_builtins.bool]
+    text: pulumi.Input[_builtins.str]
+    timeout: pulumi.Input[_builtins.int]
+    tm_name: pulumi.Input[_builtins.str]
+    uie: pulumi.Input[_builtins.bool]
+    universal: pulumi.Input[_builtins.bool]
+    value: pulumi.Input[_builtins.str]
+    virtual: pulumi.Input[_builtins.str]
+    vlan: pulumi.Input[_builtins.str]
+    vlan_id: pulumi.Input[_builtins.int]
+    wam: pulumi.Input[_builtins.bool]
+    write: pulumi.Input[_builtins.bool]
+    forward: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
+    http_host: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
 
 @pulumi.input_type
 class GetPolicyRuleActionArgs:
     def __init__(__self__, *,
-                 app_service: _builtins.str,
-                 application: _builtins.str,
-                 asm: _builtins.bool,
-                 avr: _builtins.bool,
-                 cache: _builtins.bool,
-                 carp: _builtins.bool,
-                 category: _builtins.str,
-                 classify: _builtins.bool,
-                 clone_pool: _builtins.str,
-                 code: _builtins.int,
-                 compress: _builtins.bool,
-                 connection: _builtins.bool,
-                 content: _builtins.str,
-                 cookie_hash: _builtins.bool,
-                 cookie_insert: _builtins.bool,
-                 cookie_passive: _builtins.bool,
-                 cookie_rewrite: _builtins.bool,
-                 decompress: _builtins.bool,
-                 defer: _builtins.bool,
-                 destination_address: _builtins.bool,
-                 disable: _builtins.bool,
-                 domain: _builtins.str,
-                 enable: _builtins.bool,
-                 expiry: _builtins.str,
-                 expiry_secs: _builtins.int,
-                 expression: _builtins.str,
-                 extension: _builtins.str,
-                 facility: _builtins.str,
-                 from_profile: _builtins.str,
-                 hash: _builtins.bool,
-                 host: _builtins.str,
-                 http: _builtins.bool,
-                 http_basic_auth: _builtins.bool,
-                 http_cookie: _builtins.bool,
-                 http_header: _builtins.bool,
-                 http_referer: _builtins.bool,
-                 http_reply: _builtins.bool,
-                 http_set_cookie: _builtins.bool,
-                 http_uri: _builtins.bool,
-                 ifile: _builtins.str,
-                 insert: _builtins.bool,
-                 internal_virtual: _builtins.str,
-                 ip_address: _builtins.str,
-                 key: _builtins.str,
-                 l7dos: _builtins.bool,
-                 length: _builtins.int,
-                 location: _builtins.str,
-                 log: _builtins.bool,
-                 ltm_policy: _builtins.bool,
-                 member: _builtins.str,
-                 message: _builtins.str,
-                 netmask: _builtins.str,
-                 nexthop: _builtins.str,
-                 node: _builtins.str,
-                 offset: _builtins.int,
-                 path: _builtins.str,
-                 pem: _builtins.bool,
-                 persist: _builtins.bool,
-                 pin: _builtins.bool,
-                 policy: _builtins.str,
-                 pool: _builtins.str,
-                 port: _builtins.int,
-                 priority: _builtins.str,
-                 profile: _builtins.str,
-                 protocol: _builtins.str,
-                 query_string: _builtins.str,
-                 rateclass: _builtins.str,
-                 redirect: _builtins.bool,
-                 remove: _builtins.bool,
-                 replace: _builtins.bool,
-                 request: _builtins.bool,
-                 request_adapt: _builtins.bool,
-                 reset: _builtins.bool,
-                 response: _builtins.bool,
-                 response_adapt: _builtins.bool,
-                 scheme: _builtins.str,
-                 script: _builtins.str,
-                 select: _builtins.bool,
-                 server_ssl: _builtins.bool,
-                 set_variable: _builtins.bool,
-                 shutdown: _builtins.bool,
-                 snat: _builtins.str,
-                 snatpool: _builtins.str,
-                 source_address: _builtins.bool,
-                 ssl_client_hello: _builtins.bool,
-                 ssl_server_handshake: _builtins.bool,
-                 ssl_server_hello: _builtins.bool,
-                 ssl_session_id: _builtins.bool,
-                 status: _builtins.int,
-                 tcl: _builtins.bool,
-                 tcp_nagle: _builtins.bool,
-                 text: _builtins.str,
-                 timeout: _builtins.int,
-                 tm_name: _builtins.str,
-                 uie: _builtins.bool,
-                 universal: _builtins.bool,
-                 value: _builtins.str,
-                 virtual: _builtins.str,
-                 vlan: _builtins.str,
-                 vlan_id: _builtins.int,
-                 wam: _builtins.bool,
-                 write: _builtins.bool,
-                 forward: Optional[_builtins.bool] = None,
-                 http_host: Optional[_builtins.bool] = None):
+                 app_service: pulumi.Input[_builtins.str],
+                 application: pulumi.Input[_builtins.str],
+                 asm: pulumi.Input[_builtins.bool],
+                 avr: pulumi.Input[_builtins.bool],
+                 cache: pulumi.Input[_builtins.bool],
+                 carp: pulumi.Input[_builtins.bool],
+                 category: pulumi.Input[_builtins.str],
+                 classify: pulumi.Input[_builtins.bool],
+                 clone_pool: pulumi.Input[_builtins.str],
+                 code: pulumi.Input[_builtins.int],
+                 compress: pulumi.Input[_builtins.bool],
+                 connection: pulumi.Input[_builtins.bool],
+                 content: pulumi.Input[_builtins.str],
+                 cookie_hash: pulumi.Input[_builtins.bool],
+                 cookie_insert: pulumi.Input[_builtins.bool],
+                 cookie_passive: pulumi.Input[_builtins.bool],
+                 cookie_rewrite: pulumi.Input[_builtins.bool],
+                 decompress: pulumi.Input[_builtins.bool],
+                 defer: pulumi.Input[_builtins.bool],
+                 destination_address: pulumi.Input[_builtins.bool],
+                 disable: pulumi.Input[_builtins.bool],
+                 domain: pulumi.Input[_builtins.str],
+                 enable: pulumi.Input[_builtins.bool],
+                 expiry: pulumi.Input[_builtins.str],
+                 expiry_secs: pulumi.Input[_builtins.int],
+                 expression: pulumi.Input[_builtins.str],
+                 extension: pulumi.Input[_builtins.str],
+                 facility: pulumi.Input[_builtins.str],
+                 from_profile: pulumi.Input[_builtins.str],
+                 hash: pulumi.Input[_builtins.bool],
+                 host: pulumi.Input[_builtins.str],
+                 http: pulumi.Input[_builtins.bool],
+                 http_basic_auth: pulumi.Input[_builtins.bool],
+                 http_cookie: pulumi.Input[_builtins.bool],
+                 http_header: pulumi.Input[_builtins.bool],
+                 http_referer: pulumi.Input[_builtins.bool],
+                 http_reply: pulumi.Input[_builtins.bool],
+                 http_set_cookie: pulumi.Input[_builtins.bool],
+                 http_uri: pulumi.Input[_builtins.bool],
+                 ifile: pulumi.Input[_builtins.str],
+                 insert: pulumi.Input[_builtins.bool],
+                 internal_virtual: pulumi.Input[_builtins.str],
+                 ip_address: pulumi.Input[_builtins.str],
+                 key: pulumi.Input[_builtins.str],
+                 l7dos: pulumi.Input[_builtins.bool],
+                 length: pulumi.Input[_builtins.int],
+                 location: pulumi.Input[_builtins.str],
+                 log: pulumi.Input[_builtins.bool],
+                 ltm_policy: pulumi.Input[_builtins.bool],
+                 member: pulumi.Input[_builtins.str],
+                 message: pulumi.Input[_builtins.str],
+                 netmask: pulumi.Input[_builtins.str],
+                 nexthop: pulumi.Input[_builtins.str],
+                 node: pulumi.Input[_builtins.str],
+                 offset: pulumi.Input[_builtins.int],
+                 path: pulumi.Input[_builtins.str],
+                 pem: pulumi.Input[_builtins.bool],
+                 persist: pulumi.Input[_builtins.bool],
+                 pin: pulumi.Input[_builtins.bool],
+                 policy: pulumi.Input[_builtins.str],
+                 pool: pulumi.Input[_builtins.str],
+                 port: pulumi.Input[_builtins.int],
+                 priority: pulumi.Input[_builtins.str],
+                 profile: pulumi.Input[_builtins.str],
+                 protocol: pulumi.Input[_builtins.str],
+                 query_string: pulumi.Input[_builtins.str],
+                 rateclass: pulumi.Input[_builtins.str],
+                 redirect: pulumi.Input[_builtins.bool],
+                 remove: pulumi.Input[_builtins.bool],
+                 replace: pulumi.Input[_builtins.bool],
+                 request: pulumi.Input[_builtins.bool],
+                 request_adapt: pulumi.Input[_builtins.bool],
+                 reset: pulumi.Input[_builtins.bool],
+                 response: pulumi.Input[_builtins.bool],
+                 response_adapt: pulumi.Input[_builtins.bool],
+                 scheme: pulumi.Input[_builtins.str],
+                 script: pulumi.Input[_builtins.str],
+                 select: pulumi.Input[_builtins.bool],
+                 server_ssl: pulumi.Input[_builtins.bool],
+                 set_variable: pulumi.Input[_builtins.bool],
+                 shutdown: pulumi.Input[_builtins.bool],
+                 snat: pulumi.Input[_builtins.str],
+                 snatpool: pulumi.Input[_builtins.str],
+                 source_address: pulumi.Input[_builtins.bool],
+                 ssl_client_hello: pulumi.Input[_builtins.bool],
+                 ssl_server_handshake: pulumi.Input[_builtins.bool],
+                 ssl_server_hello: pulumi.Input[_builtins.bool],
+                 ssl_session_id: pulumi.Input[_builtins.bool],
+                 status: pulumi.Input[_builtins.int],
+                 tcl: pulumi.Input[_builtins.bool],
+                 tcp_nagle: pulumi.Input[_builtins.bool],
+                 text: pulumi.Input[_builtins.str],
+                 timeout: pulumi.Input[_builtins.int],
+                 tm_name: pulumi.Input[_builtins.str],
+                 uie: pulumi.Input[_builtins.bool],
+                 universal: pulumi.Input[_builtins.bool],
+                 value: pulumi.Input[_builtins.str],
+                 virtual: pulumi.Input[_builtins.str],
+                 vlan: pulumi.Input[_builtins.str],
+                 vlan_id: pulumi.Input[_builtins.int],
+                 wam: pulumi.Input[_builtins.bool],
+                 write: pulumi.Input[_builtins.bool],
+                 forward: pulumi.Input[Optional[_builtins.bool]] = None,
+                 http_host: pulumi.Input[Optional[_builtins.bool]] = None):
         pulumi.set(__self__, "app_service", app_service)
         pulumi.set(__self__, "application", application)
         pulumi.set(__self__, "asm", asm)
@@ -4145,1128 +4145,1128 @@ class GetPolicyRuleActionArgs:
 
     @_builtins.property
     @pulumi.getter(name="appService")
-    def app_service(self) -> _builtins.str:
+    def app_service(self) -> pulumi.Input[_builtins.str]:
         return pulumi.get(self, "app_service")
 
     @app_service.setter
-    def app_service(self, value: _builtins.str):
+    def app_service(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "app_service", value)
 
     @_builtins.property
     @pulumi.getter
-    def application(self) -> _builtins.str:
+    def application(self) -> pulumi.Input[_builtins.str]:
         return pulumi.get(self, "application")
 
     @application.setter
-    def application(self, value: _builtins.str):
+    def application(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "application", value)
 
     @_builtins.property
     @pulumi.getter
-    def asm(self) -> _builtins.bool:
+    def asm(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "asm")
 
     @asm.setter
-    def asm(self, value: _builtins.bool):
+    def asm(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "asm", value)
 
     @_builtins.property
     @pulumi.getter
-    def avr(self) -> _builtins.bool:
+    def avr(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "avr")
 
     @avr.setter
-    def avr(self, value: _builtins.bool):
+    def avr(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "avr", value)
 
     @_builtins.property
     @pulumi.getter
-    def cache(self) -> _builtins.bool:
+    def cache(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "cache")
 
     @cache.setter
-    def cache(self, value: _builtins.bool):
+    def cache(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "cache", value)
 
     @_builtins.property
     @pulumi.getter
-    def carp(self) -> _builtins.bool:
+    def carp(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "carp")
 
     @carp.setter
-    def carp(self, value: _builtins.bool):
+    def carp(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "carp", value)
 
     @_builtins.property
     @pulumi.getter
-    def category(self) -> _builtins.str:
+    def category(self) -> pulumi.Input[_builtins.str]:
         return pulumi.get(self, "category")
 
     @category.setter
-    def category(self, value: _builtins.str):
+    def category(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "category", value)
 
     @_builtins.property
     @pulumi.getter
-    def classify(self) -> _builtins.bool:
+    def classify(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "classify")
 
     @classify.setter
-    def classify(self, value: _builtins.bool):
+    def classify(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "classify", value)
 
     @_builtins.property
     @pulumi.getter(name="clonePool")
-    def clone_pool(self) -> _builtins.str:
+    def clone_pool(self) -> pulumi.Input[_builtins.str]:
         return pulumi.get(self, "clone_pool")
 
     @clone_pool.setter
-    def clone_pool(self, value: _builtins.str):
+    def clone_pool(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "clone_pool", value)
 
     @_builtins.property
     @pulumi.getter
-    def code(self) -> _builtins.int:
+    def code(self) -> pulumi.Input[_builtins.int]:
         return pulumi.get(self, "code")
 
     @code.setter
-    def code(self, value: _builtins.int):
+    def code(self, value: pulumi.Input[_builtins.int]):
         pulumi.set(self, "code", value)
 
     @_builtins.property
     @pulumi.getter
-    def compress(self) -> _builtins.bool:
+    def compress(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "compress")
 
     @compress.setter
-    def compress(self, value: _builtins.bool):
+    def compress(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "compress", value)
 
     @_builtins.property
     @pulumi.getter
-    def connection(self) -> _builtins.bool:
+    def connection(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "connection")
 
     @connection.setter
-    def connection(self, value: _builtins.bool):
+    def connection(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "connection", value)
 
     @_builtins.property
     @pulumi.getter
-    def content(self) -> _builtins.str:
+    def content(self) -> pulumi.Input[_builtins.str]:
         return pulumi.get(self, "content")
 
     @content.setter
-    def content(self, value: _builtins.str):
+    def content(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "content", value)
 
     @_builtins.property
     @pulumi.getter(name="cookieHash")
-    def cookie_hash(self) -> _builtins.bool:
+    def cookie_hash(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "cookie_hash")
 
     @cookie_hash.setter
-    def cookie_hash(self, value: _builtins.bool):
+    def cookie_hash(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "cookie_hash", value)
 
     @_builtins.property
     @pulumi.getter(name="cookieInsert")
-    def cookie_insert(self) -> _builtins.bool:
+    def cookie_insert(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "cookie_insert")
 
     @cookie_insert.setter
-    def cookie_insert(self, value: _builtins.bool):
+    def cookie_insert(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "cookie_insert", value)
 
     @_builtins.property
     @pulumi.getter(name="cookiePassive")
-    def cookie_passive(self) -> _builtins.bool:
+    def cookie_passive(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "cookie_passive")
 
     @cookie_passive.setter
-    def cookie_passive(self, value: _builtins.bool):
+    def cookie_passive(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "cookie_passive", value)
 
     @_builtins.property
     @pulumi.getter(name="cookieRewrite")
-    def cookie_rewrite(self) -> _builtins.bool:
+    def cookie_rewrite(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "cookie_rewrite")
 
     @cookie_rewrite.setter
-    def cookie_rewrite(self, value: _builtins.bool):
+    def cookie_rewrite(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "cookie_rewrite", value)
 
     @_builtins.property
     @pulumi.getter
-    def decompress(self) -> _builtins.bool:
+    def decompress(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "decompress")
 
     @decompress.setter
-    def decompress(self, value: _builtins.bool):
+    def decompress(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "decompress", value)
 
     @_builtins.property
     @pulumi.getter
-    def defer(self) -> _builtins.bool:
+    def defer(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "defer")
 
     @defer.setter
-    def defer(self, value: _builtins.bool):
+    def defer(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "defer", value)
 
     @_builtins.property
     @pulumi.getter(name="destinationAddress")
-    def destination_address(self) -> _builtins.bool:
+    def destination_address(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "destination_address")
 
     @destination_address.setter
-    def destination_address(self, value: _builtins.bool):
+    def destination_address(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "destination_address", value)
 
     @_builtins.property
     @pulumi.getter
-    def disable(self) -> _builtins.bool:
+    def disable(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "disable")
 
     @disable.setter
-    def disable(self, value: _builtins.bool):
+    def disable(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "disable", value)
 
     @_builtins.property
     @pulumi.getter
-    def domain(self) -> _builtins.str:
+    def domain(self) -> pulumi.Input[_builtins.str]:
         return pulumi.get(self, "domain")
 
     @domain.setter
-    def domain(self, value: _builtins.str):
+    def domain(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "domain", value)
 
     @_builtins.property
     @pulumi.getter
-    def enable(self) -> _builtins.bool:
+    def enable(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "enable")
 
     @enable.setter
-    def enable(self, value: _builtins.bool):
+    def enable(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "enable", value)
 
     @_builtins.property
     @pulumi.getter
-    def expiry(self) -> _builtins.str:
+    def expiry(self) -> pulumi.Input[_builtins.str]:
         return pulumi.get(self, "expiry")
 
     @expiry.setter
-    def expiry(self, value: _builtins.str):
+    def expiry(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "expiry", value)
 
     @_builtins.property
     @pulumi.getter(name="expirySecs")
-    def expiry_secs(self) -> _builtins.int:
+    def expiry_secs(self) -> pulumi.Input[_builtins.int]:
         return pulumi.get(self, "expiry_secs")
 
     @expiry_secs.setter
-    def expiry_secs(self, value: _builtins.int):
+    def expiry_secs(self, value: pulumi.Input[_builtins.int]):
         pulumi.set(self, "expiry_secs", value)
 
     @_builtins.property
     @pulumi.getter
-    def expression(self) -> _builtins.str:
+    def expression(self) -> pulumi.Input[_builtins.str]:
         return pulumi.get(self, "expression")
 
     @expression.setter
-    def expression(self, value: _builtins.str):
+    def expression(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "expression", value)
 
     @_builtins.property
     @pulumi.getter
-    def extension(self) -> _builtins.str:
+    def extension(self) -> pulumi.Input[_builtins.str]:
         return pulumi.get(self, "extension")
 
     @extension.setter
-    def extension(self, value: _builtins.str):
+    def extension(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "extension", value)
 
     @_builtins.property
     @pulumi.getter
-    def facility(self) -> _builtins.str:
+    def facility(self) -> pulumi.Input[_builtins.str]:
         return pulumi.get(self, "facility")
 
     @facility.setter
-    def facility(self, value: _builtins.str):
+    def facility(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "facility", value)
 
     @_builtins.property
     @pulumi.getter(name="fromProfile")
-    def from_profile(self) -> _builtins.str:
+    def from_profile(self) -> pulumi.Input[_builtins.str]:
         return pulumi.get(self, "from_profile")
 
     @from_profile.setter
-    def from_profile(self, value: _builtins.str):
+    def from_profile(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "from_profile", value)
 
     @_builtins.property
     @pulumi.getter
-    def hash(self) -> _builtins.bool:
+    def hash(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "hash")
 
     @hash.setter
-    def hash(self, value: _builtins.bool):
+    def hash(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "hash", value)
 
     @_builtins.property
     @pulumi.getter
-    def host(self) -> _builtins.str:
+    def host(self) -> pulumi.Input[_builtins.str]:
         return pulumi.get(self, "host")
 
     @host.setter
-    def host(self, value: _builtins.str):
+    def host(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "host", value)
 
     @_builtins.property
     @pulumi.getter
-    def http(self) -> _builtins.bool:
+    def http(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "http")
 
     @http.setter
-    def http(self, value: _builtins.bool):
+    def http(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "http", value)
 
     @_builtins.property
     @pulumi.getter(name="httpBasicAuth")
-    def http_basic_auth(self) -> _builtins.bool:
+    def http_basic_auth(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "http_basic_auth")
 
     @http_basic_auth.setter
-    def http_basic_auth(self, value: _builtins.bool):
+    def http_basic_auth(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "http_basic_auth", value)
 
     @_builtins.property
     @pulumi.getter(name="httpCookie")
-    def http_cookie(self) -> _builtins.bool:
+    def http_cookie(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "http_cookie")
 
     @http_cookie.setter
-    def http_cookie(self, value: _builtins.bool):
+    def http_cookie(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "http_cookie", value)
 
     @_builtins.property
     @pulumi.getter(name="httpHeader")
-    def http_header(self) -> _builtins.bool:
+    def http_header(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "http_header")
 
     @http_header.setter
-    def http_header(self, value: _builtins.bool):
+    def http_header(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "http_header", value)
 
     @_builtins.property
     @pulumi.getter(name="httpReferer")
-    def http_referer(self) -> _builtins.bool:
+    def http_referer(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "http_referer")
 
     @http_referer.setter
-    def http_referer(self, value: _builtins.bool):
+    def http_referer(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "http_referer", value)
 
     @_builtins.property
     @pulumi.getter(name="httpReply")
-    def http_reply(self) -> _builtins.bool:
+    def http_reply(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "http_reply")
 
     @http_reply.setter
-    def http_reply(self, value: _builtins.bool):
+    def http_reply(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "http_reply", value)
 
     @_builtins.property
     @pulumi.getter(name="httpSetCookie")
-    def http_set_cookie(self) -> _builtins.bool:
+    def http_set_cookie(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "http_set_cookie")
 
     @http_set_cookie.setter
-    def http_set_cookie(self, value: _builtins.bool):
+    def http_set_cookie(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "http_set_cookie", value)
 
     @_builtins.property
     @pulumi.getter(name="httpUri")
-    def http_uri(self) -> _builtins.bool:
+    def http_uri(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "http_uri")
 
     @http_uri.setter
-    def http_uri(self, value: _builtins.bool):
+    def http_uri(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "http_uri", value)
 
     @_builtins.property
     @pulumi.getter
-    def ifile(self) -> _builtins.str:
+    def ifile(self) -> pulumi.Input[_builtins.str]:
         return pulumi.get(self, "ifile")
 
     @ifile.setter
-    def ifile(self, value: _builtins.str):
+    def ifile(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "ifile", value)
 
     @_builtins.property
     @pulumi.getter
-    def insert(self) -> _builtins.bool:
+    def insert(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "insert")
 
     @insert.setter
-    def insert(self, value: _builtins.bool):
+    def insert(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "insert", value)
 
     @_builtins.property
     @pulumi.getter(name="internalVirtual")
-    def internal_virtual(self) -> _builtins.str:
+    def internal_virtual(self) -> pulumi.Input[_builtins.str]:
         return pulumi.get(self, "internal_virtual")
 
     @internal_virtual.setter
-    def internal_virtual(self, value: _builtins.str):
+    def internal_virtual(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "internal_virtual", value)
 
     @_builtins.property
     @pulumi.getter(name="ipAddress")
-    def ip_address(self) -> _builtins.str:
+    def ip_address(self) -> pulumi.Input[_builtins.str]:
         return pulumi.get(self, "ip_address")
 
     @ip_address.setter
-    def ip_address(self, value: _builtins.str):
+    def ip_address(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "ip_address", value)
 
     @_builtins.property
     @pulumi.getter
-    def key(self) -> _builtins.str:
+    def key(self) -> pulumi.Input[_builtins.str]:
         return pulumi.get(self, "key")
 
     @key.setter
-    def key(self, value: _builtins.str):
+    def key(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "key", value)
 
     @_builtins.property
     @pulumi.getter
-    def l7dos(self) -> _builtins.bool:
+    def l7dos(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "l7dos")
 
     @l7dos.setter
-    def l7dos(self, value: _builtins.bool):
+    def l7dos(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "l7dos", value)
 
     @_builtins.property
     @pulumi.getter
-    def length(self) -> _builtins.int:
+    def length(self) -> pulumi.Input[_builtins.int]:
         return pulumi.get(self, "length")
 
     @length.setter
-    def length(self, value: _builtins.int):
+    def length(self, value: pulumi.Input[_builtins.int]):
         pulumi.set(self, "length", value)
 
     @_builtins.property
     @pulumi.getter
-    def location(self) -> _builtins.str:
+    def location(self) -> pulumi.Input[_builtins.str]:
         return pulumi.get(self, "location")
 
     @location.setter
-    def location(self, value: _builtins.str):
+    def location(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "location", value)
 
     @_builtins.property
     @pulumi.getter
-    def log(self) -> _builtins.bool:
+    def log(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "log")
 
     @log.setter
-    def log(self, value: _builtins.bool):
+    def log(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "log", value)
 
     @_builtins.property
     @pulumi.getter(name="ltmPolicy")
-    def ltm_policy(self) -> _builtins.bool:
+    def ltm_policy(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "ltm_policy")
 
     @ltm_policy.setter
-    def ltm_policy(self, value: _builtins.bool):
+    def ltm_policy(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "ltm_policy", value)
 
     @_builtins.property
     @pulumi.getter
-    def member(self) -> _builtins.str:
+    def member(self) -> pulumi.Input[_builtins.str]:
         return pulumi.get(self, "member")
 
     @member.setter
-    def member(self, value: _builtins.str):
+    def member(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "member", value)
 
     @_builtins.property
     @pulumi.getter
-    def message(self) -> _builtins.str:
+    def message(self) -> pulumi.Input[_builtins.str]:
         return pulumi.get(self, "message")
 
     @message.setter
-    def message(self, value: _builtins.str):
+    def message(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "message", value)
 
     @_builtins.property
     @pulumi.getter
-    def netmask(self) -> _builtins.str:
+    def netmask(self) -> pulumi.Input[_builtins.str]:
         return pulumi.get(self, "netmask")
 
     @netmask.setter
-    def netmask(self, value: _builtins.str):
+    def netmask(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "netmask", value)
 
     @_builtins.property
     @pulumi.getter
-    def nexthop(self) -> _builtins.str:
+    def nexthop(self) -> pulumi.Input[_builtins.str]:
         return pulumi.get(self, "nexthop")
 
     @nexthop.setter
-    def nexthop(self, value: _builtins.str):
+    def nexthop(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "nexthop", value)
 
     @_builtins.property
     @pulumi.getter
-    def node(self) -> _builtins.str:
+    def node(self) -> pulumi.Input[_builtins.str]:
         return pulumi.get(self, "node")
 
     @node.setter
-    def node(self, value: _builtins.str):
+    def node(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "node", value)
 
     @_builtins.property
     @pulumi.getter
-    def offset(self) -> _builtins.int:
+    def offset(self) -> pulumi.Input[_builtins.int]:
         return pulumi.get(self, "offset")
 
     @offset.setter
-    def offset(self, value: _builtins.int):
+    def offset(self, value: pulumi.Input[_builtins.int]):
         pulumi.set(self, "offset", value)
 
     @_builtins.property
     @pulumi.getter
-    def path(self) -> _builtins.str:
+    def path(self) -> pulumi.Input[_builtins.str]:
         return pulumi.get(self, "path")
 
     @path.setter
-    def path(self, value: _builtins.str):
+    def path(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "path", value)
 
     @_builtins.property
     @pulumi.getter
-    def pem(self) -> _builtins.bool:
+    def pem(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "pem")
 
     @pem.setter
-    def pem(self, value: _builtins.bool):
+    def pem(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "pem", value)
 
     @_builtins.property
     @pulumi.getter
-    def persist(self) -> _builtins.bool:
+    def persist(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "persist")
 
     @persist.setter
-    def persist(self, value: _builtins.bool):
+    def persist(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "persist", value)
 
     @_builtins.property
     @pulumi.getter
-    def pin(self) -> _builtins.bool:
+    def pin(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "pin")
 
     @pin.setter
-    def pin(self, value: _builtins.bool):
+    def pin(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "pin", value)
 
     @_builtins.property
     @pulumi.getter
-    def policy(self) -> _builtins.str:
+    def policy(self) -> pulumi.Input[_builtins.str]:
         return pulumi.get(self, "policy")
 
     @policy.setter
-    def policy(self, value: _builtins.str):
+    def policy(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "policy", value)
 
     @_builtins.property
     @pulumi.getter
-    def pool(self) -> _builtins.str:
+    def pool(self) -> pulumi.Input[_builtins.str]:
         return pulumi.get(self, "pool")
 
     @pool.setter
-    def pool(self, value: _builtins.str):
+    def pool(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "pool", value)
 
     @_builtins.property
     @pulumi.getter
-    def port(self) -> _builtins.int:
+    def port(self) -> pulumi.Input[_builtins.int]:
         return pulumi.get(self, "port")
 
     @port.setter
-    def port(self, value: _builtins.int):
+    def port(self, value: pulumi.Input[_builtins.int]):
         pulumi.set(self, "port", value)
 
     @_builtins.property
     @pulumi.getter
-    def priority(self) -> _builtins.str:
+    def priority(self) -> pulumi.Input[_builtins.str]:
         return pulumi.get(self, "priority")
 
     @priority.setter
-    def priority(self, value: _builtins.str):
+    def priority(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "priority", value)
 
     @_builtins.property
     @pulumi.getter
-    def profile(self) -> _builtins.str:
+    def profile(self) -> pulumi.Input[_builtins.str]:
         return pulumi.get(self, "profile")
 
     @profile.setter
-    def profile(self, value: _builtins.str):
+    def profile(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "profile", value)
 
     @_builtins.property
     @pulumi.getter
-    def protocol(self) -> _builtins.str:
+    def protocol(self) -> pulumi.Input[_builtins.str]:
         return pulumi.get(self, "protocol")
 
     @protocol.setter
-    def protocol(self, value: _builtins.str):
+    def protocol(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "protocol", value)
 
     @_builtins.property
     @pulumi.getter(name="queryString")
-    def query_string(self) -> _builtins.str:
+    def query_string(self) -> pulumi.Input[_builtins.str]:
         return pulumi.get(self, "query_string")
 
     @query_string.setter
-    def query_string(self, value: _builtins.str):
+    def query_string(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "query_string", value)
 
     @_builtins.property
     @pulumi.getter
-    def rateclass(self) -> _builtins.str:
+    def rateclass(self) -> pulumi.Input[_builtins.str]:
         return pulumi.get(self, "rateclass")
 
     @rateclass.setter
-    def rateclass(self, value: _builtins.str):
+    def rateclass(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "rateclass", value)
 
     @_builtins.property
     @pulumi.getter
-    def redirect(self) -> _builtins.bool:
+    def redirect(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "redirect")
 
     @redirect.setter
-    def redirect(self, value: _builtins.bool):
+    def redirect(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "redirect", value)
 
     @_builtins.property
     @pulumi.getter
-    def remove(self) -> _builtins.bool:
+    def remove(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "remove")
 
     @remove.setter
-    def remove(self, value: _builtins.bool):
+    def remove(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "remove", value)
 
     @_builtins.property
     @pulumi.getter
-    def replace(self) -> _builtins.bool:
+    def replace(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "replace")
 
     @replace.setter
-    def replace(self, value: _builtins.bool):
+    def replace(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "replace", value)
 
     @_builtins.property
     @pulumi.getter
-    def request(self) -> _builtins.bool:
+    def request(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "request")
 
     @request.setter
-    def request(self, value: _builtins.bool):
+    def request(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "request", value)
 
     @_builtins.property
     @pulumi.getter(name="requestAdapt")
-    def request_adapt(self) -> _builtins.bool:
+    def request_adapt(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "request_adapt")
 
     @request_adapt.setter
-    def request_adapt(self, value: _builtins.bool):
+    def request_adapt(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "request_adapt", value)
 
     @_builtins.property
     @pulumi.getter
-    def reset(self) -> _builtins.bool:
+    def reset(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "reset")
 
     @reset.setter
-    def reset(self, value: _builtins.bool):
+    def reset(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "reset", value)
 
     @_builtins.property
     @pulumi.getter
-    def response(self) -> _builtins.bool:
+    def response(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "response")
 
     @response.setter
-    def response(self, value: _builtins.bool):
+    def response(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "response", value)
 
     @_builtins.property
     @pulumi.getter(name="responseAdapt")
-    def response_adapt(self) -> _builtins.bool:
+    def response_adapt(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "response_adapt")
 
     @response_adapt.setter
-    def response_adapt(self, value: _builtins.bool):
+    def response_adapt(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "response_adapt", value)
 
     @_builtins.property
     @pulumi.getter
-    def scheme(self) -> _builtins.str:
+    def scheme(self) -> pulumi.Input[_builtins.str]:
         return pulumi.get(self, "scheme")
 
     @scheme.setter
-    def scheme(self, value: _builtins.str):
+    def scheme(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "scheme", value)
 
     @_builtins.property
     @pulumi.getter
-    def script(self) -> _builtins.str:
+    def script(self) -> pulumi.Input[_builtins.str]:
         return pulumi.get(self, "script")
 
     @script.setter
-    def script(self, value: _builtins.str):
+    def script(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "script", value)
 
     @_builtins.property
     @pulumi.getter
-    def select(self) -> _builtins.bool:
+    def select(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "select")
 
     @select.setter
-    def select(self, value: _builtins.bool):
+    def select(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "select", value)
 
     @_builtins.property
     @pulumi.getter(name="serverSsl")
-    def server_ssl(self) -> _builtins.bool:
+    def server_ssl(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "server_ssl")
 
     @server_ssl.setter
-    def server_ssl(self, value: _builtins.bool):
+    def server_ssl(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "server_ssl", value)
 
     @_builtins.property
     @pulumi.getter(name="setVariable")
-    def set_variable(self) -> _builtins.bool:
+    def set_variable(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "set_variable")
 
     @set_variable.setter
-    def set_variable(self, value: _builtins.bool):
+    def set_variable(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "set_variable", value)
 
     @_builtins.property
     @pulumi.getter
-    def shutdown(self) -> _builtins.bool:
+    def shutdown(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "shutdown")
 
     @shutdown.setter
-    def shutdown(self, value: _builtins.bool):
+    def shutdown(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "shutdown", value)
 
     @_builtins.property
     @pulumi.getter
-    def snat(self) -> _builtins.str:
+    def snat(self) -> pulumi.Input[_builtins.str]:
         return pulumi.get(self, "snat")
 
     @snat.setter
-    def snat(self, value: _builtins.str):
+    def snat(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "snat", value)
 
     @_builtins.property
     @pulumi.getter
-    def snatpool(self) -> _builtins.str:
+    def snatpool(self) -> pulumi.Input[_builtins.str]:
         return pulumi.get(self, "snatpool")
 
     @snatpool.setter
-    def snatpool(self, value: _builtins.str):
+    def snatpool(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "snatpool", value)
 
     @_builtins.property
     @pulumi.getter(name="sourceAddress")
-    def source_address(self) -> _builtins.bool:
+    def source_address(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "source_address")
 
     @source_address.setter
-    def source_address(self, value: _builtins.bool):
+    def source_address(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "source_address", value)
 
     @_builtins.property
     @pulumi.getter(name="sslClientHello")
-    def ssl_client_hello(self) -> _builtins.bool:
+    def ssl_client_hello(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "ssl_client_hello")
 
     @ssl_client_hello.setter
-    def ssl_client_hello(self, value: _builtins.bool):
+    def ssl_client_hello(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "ssl_client_hello", value)
 
     @_builtins.property
     @pulumi.getter(name="sslServerHandshake")
-    def ssl_server_handshake(self) -> _builtins.bool:
+    def ssl_server_handshake(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "ssl_server_handshake")
 
     @ssl_server_handshake.setter
-    def ssl_server_handshake(self, value: _builtins.bool):
+    def ssl_server_handshake(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "ssl_server_handshake", value)
 
     @_builtins.property
     @pulumi.getter(name="sslServerHello")
-    def ssl_server_hello(self) -> _builtins.bool:
+    def ssl_server_hello(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "ssl_server_hello")
 
     @ssl_server_hello.setter
-    def ssl_server_hello(self, value: _builtins.bool):
+    def ssl_server_hello(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "ssl_server_hello", value)
 
     @_builtins.property
     @pulumi.getter(name="sslSessionId")
-    def ssl_session_id(self) -> _builtins.bool:
+    def ssl_session_id(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "ssl_session_id")
 
     @ssl_session_id.setter
-    def ssl_session_id(self, value: _builtins.bool):
+    def ssl_session_id(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "ssl_session_id", value)
 
     @_builtins.property
     @pulumi.getter
-    def status(self) -> _builtins.int:
+    def status(self) -> pulumi.Input[_builtins.int]:
         return pulumi.get(self, "status")
 
     @status.setter
-    def status(self, value: _builtins.int):
+    def status(self, value: pulumi.Input[_builtins.int]):
         pulumi.set(self, "status", value)
 
     @_builtins.property
     @pulumi.getter
-    def tcl(self) -> _builtins.bool:
+    def tcl(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "tcl")
 
     @tcl.setter
-    def tcl(self, value: _builtins.bool):
+    def tcl(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "tcl", value)
 
     @_builtins.property
     @pulumi.getter(name="tcpNagle")
-    def tcp_nagle(self) -> _builtins.bool:
+    def tcp_nagle(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "tcp_nagle")
 
     @tcp_nagle.setter
-    def tcp_nagle(self, value: _builtins.bool):
+    def tcp_nagle(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "tcp_nagle", value)
 
     @_builtins.property
     @pulumi.getter
-    def text(self) -> _builtins.str:
+    def text(self) -> pulumi.Input[_builtins.str]:
         return pulumi.get(self, "text")
 
     @text.setter
-    def text(self, value: _builtins.str):
+    def text(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "text", value)
 
     @_builtins.property
     @pulumi.getter
-    def timeout(self) -> _builtins.int:
+    def timeout(self) -> pulumi.Input[_builtins.int]:
         return pulumi.get(self, "timeout")
 
     @timeout.setter
-    def timeout(self, value: _builtins.int):
+    def timeout(self, value: pulumi.Input[_builtins.int]):
         pulumi.set(self, "timeout", value)
 
     @_builtins.property
     @pulumi.getter(name="tmName")
-    def tm_name(self) -> _builtins.str:
+    def tm_name(self) -> pulumi.Input[_builtins.str]:
         return pulumi.get(self, "tm_name")
 
     @tm_name.setter
-    def tm_name(self, value: _builtins.str):
+    def tm_name(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "tm_name", value)
 
     @_builtins.property
     @pulumi.getter
-    def uie(self) -> _builtins.bool:
+    def uie(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "uie")
 
     @uie.setter
-    def uie(self, value: _builtins.bool):
+    def uie(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "uie", value)
 
     @_builtins.property
     @pulumi.getter
-    def universal(self) -> _builtins.bool:
+    def universal(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "universal")
 
     @universal.setter
-    def universal(self, value: _builtins.bool):
+    def universal(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "universal", value)
 
     @_builtins.property
     @pulumi.getter
-    def value(self) -> _builtins.str:
+    def value(self) -> pulumi.Input[_builtins.str]:
         return pulumi.get(self, "value")
 
     @value.setter
-    def value(self, value: _builtins.str):
+    def value(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "value", value)
 
     @_builtins.property
     @pulumi.getter
-    def virtual(self) -> _builtins.str:
+    def virtual(self) -> pulumi.Input[_builtins.str]:
         return pulumi.get(self, "virtual")
 
     @virtual.setter
-    def virtual(self, value: _builtins.str):
+    def virtual(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "virtual", value)
 
     @_builtins.property
     @pulumi.getter
-    def vlan(self) -> _builtins.str:
+    def vlan(self) -> pulumi.Input[_builtins.str]:
         return pulumi.get(self, "vlan")
 
     @vlan.setter
-    def vlan(self, value: _builtins.str):
+    def vlan(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "vlan", value)
 
     @_builtins.property
     @pulumi.getter(name="vlanId")
-    def vlan_id(self) -> _builtins.int:
+    def vlan_id(self) -> pulumi.Input[_builtins.int]:
         return pulumi.get(self, "vlan_id")
 
     @vlan_id.setter
-    def vlan_id(self, value: _builtins.int):
+    def vlan_id(self, value: pulumi.Input[_builtins.int]):
         pulumi.set(self, "vlan_id", value)
 
     @_builtins.property
     @pulumi.getter
-    def wam(self) -> _builtins.bool:
+    def wam(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "wam")
 
     @wam.setter
-    def wam(self, value: _builtins.bool):
+    def wam(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "wam", value)
 
     @_builtins.property
     @pulumi.getter
-    def write(self) -> _builtins.bool:
+    def write(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "write")
 
     @write.setter
-    def write(self, value: _builtins.bool):
+    def write(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "write", value)
 
     @_builtins.property
     @pulumi.getter
-    def forward(self) -> Optional[_builtins.bool]:
+    def forward(self) -> pulumi.Input[Optional[_builtins.bool]]:
         return pulumi.get(self, "forward")
 
     @forward.setter
-    def forward(self, value: Optional[_builtins.bool]):
+    def forward(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "forward", value)
 
     @_builtins.property
     @pulumi.getter(name="httpHost")
-    def http_host(self) -> Optional[_builtins.bool]:
+    def http_host(self) -> pulumi.Input[Optional[_builtins.bool]]:
         return pulumi.get(self, "http_host")
 
     @http_host.setter
-    def http_host(self, value: Optional[_builtins.bool]):
+    def http_host(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "http_host", value)
 
 
 class GetPolicyRuleConditionArgsDict(TypedDict):
-    address: _builtins.bool
-    all: _builtins.bool
-    app_service: _builtins.str
-    browser_type: _builtins.bool
-    browser_version: _builtins.bool
-    case_insensitive: _builtins.bool
-    case_sensitive: _builtins.bool
-    cipher: _builtins.bool
-    cipher_bits: _builtins.bool
-    client_ssl: _builtins.bool
-    code: _builtins.bool
-    common_name: _builtins.bool
-    contains: _builtins.bool
-    continent: _builtins.bool
-    country_code: _builtins.bool
-    country_name: _builtins.bool
-    cpu_usage: _builtins.bool
-    datagroup: _builtins.str
-    device_make: _builtins.bool
-    device_model: _builtins.bool
-    domain: _builtins.bool
-    ends_with: _builtins.bool
-    equals: _builtins.bool
-    expiry: _builtins.bool
-    extension: _builtins.bool
-    external: _builtins.bool
-    geoip: _builtins.bool
-    greater: _builtins.bool
-    greater_or_equal: _builtins.bool
-    host: _builtins.bool
-    http_basic_auth: _builtins.bool
-    http_cookie: _builtins.bool
-    http_header: _builtins.bool
-    http_host: _builtins.bool
-    http_method: _builtins.bool
-    http_referer: _builtins.bool
-    http_set_cookie: _builtins.bool
-    http_status: _builtins.bool
-    http_uri: _builtins.bool
-    http_user_agent: _builtins.bool
-    http_version: _builtins.bool
-    index: _builtins.int
-    internal: _builtins.bool
-    isp: _builtins.bool
-    last15secs: _builtins.bool
-    last1min: _builtins.bool
-    last5mins: _builtins.bool
-    less: _builtins.bool
-    less_or_equal: _builtins.bool
-    local: _builtins.bool
-    major: _builtins.bool
-    matches: _builtins.bool
-    minor: _builtins.bool
-    missing: _builtins.bool
-    mss: _builtins.bool
-    not_: _builtins.bool
-    org: _builtins.bool
-    password: _builtins.bool
-    path: _builtins.bool
-    path_segment: _builtins.bool
-    port: _builtins.bool
-    present: _builtins.bool
-    protocol: _builtins.bool
-    query_parameter: _builtins.bool
-    query_string: _builtins.bool
-    region_code: _builtins.bool
-    region_name: _builtins.bool
-    remote: _builtins.bool
-    request: _builtins.bool
-    response: _builtins.bool
-    route_domain: _builtins.bool
-    rtt: _builtins.bool
-    scheme: _builtins.bool
-    server_name: _builtins.bool
-    ssl_cert: _builtins.bool
-    ssl_client_hello: _builtins.bool
-    ssl_extension: _builtins.bool
-    ssl_server_handshake: _builtins.bool
-    ssl_server_hello: _builtins.bool
-    starts_with: _builtins.bool
-    tcp: _builtins.bool
-    text: _builtins.bool
-    tm_name: _builtins.str
-    unnamed_query_parameter: _builtins.bool
-    user_agent_token: _builtins.bool
-    username: _builtins.bool
-    value: _builtins.bool
-    values: Sequence[_builtins.str]
-    version: _builtins.bool
-    vlan: _builtins.bool
-    vlan_id: _builtins.bool
+    address: pulumi.Input[_builtins.bool]
+    all: pulumi.Input[_builtins.bool]
+    app_service: pulumi.Input[_builtins.str]
+    browser_type: pulumi.Input[_builtins.bool]
+    browser_version: pulumi.Input[_builtins.bool]
+    case_insensitive: pulumi.Input[_builtins.bool]
+    case_sensitive: pulumi.Input[_builtins.bool]
+    cipher: pulumi.Input[_builtins.bool]
+    cipher_bits: pulumi.Input[_builtins.bool]
+    client_ssl: pulumi.Input[_builtins.bool]
+    code: pulumi.Input[_builtins.bool]
+    common_name: pulumi.Input[_builtins.bool]
+    contains: pulumi.Input[_builtins.bool]
+    continent: pulumi.Input[_builtins.bool]
+    country_code: pulumi.Input[_builtins.bool]
+    country_name: pulumi.Input[_builtins.bool]
+    cpu_usage: pulumi.Input[_builtins.bool]
+    datagroup: pulumi.Input[_builtins.str]
+    device_make: pulumi.Input[_builtins.bool]
+    device_model: pulumi.Input[_builtins.bool]
+    domain: pulumi.Input[_builtins.bool]
+    ends_with: pulumi.Input[_builtins.bool]
+    equals: pulumi.Input[_builtins.bool]
+    expiry: pulumi.Input[_builtins.bool]
+    extension: pulumi.Input[_builtins.bool]
+    external: pulumi.Input[_builtins.bool]
+    geoip: pulumi.Input[_builtins.bool]
+    greater: pulumi.Input[_builtins.bool]
+    greater_or_equal: pulumi.Input[_builtins.bool]
+    host: pulumi.Input[_builtins.bool]
+    http_basic_auth: pulumi.Input[_builtins.bool]
+    http_cookie: pulumi.Input[_builtins.bool]
+    http_header: pulumi.Input[_builtins.bool]
+    http_host: pulumi.Input[_builtins.bool]
+    http_method: pulumi.Input[_builtins.bool]
+    http_referer: pulumi.Input[_builtins.bool]
+    http_set_cookie: pulumi.Input[_builtins.bool]
+    http_status: pulumi.Input[_builtins.bool]
+    http_uri: pulumi.Input[_builtins.bool]
+    http_user_agent: pulumi.Input[_builtins.bool]
+    http_version: pulumi.Input[_builtins.bool]
+    index: pulumi.Input[_builtins.int]
+    internal: pulumi.Input[_builtins.bool]
+    isp: pulumi.Input[_builtins.bool]
+    last15secs: pulumi.Input[_builtins.bool]
+    last1min: pulumi.Input[_builtins.bool]
+    last5mins: pulumi.Input[_builtins.bool]
+    less: pulumi.Input[_builtins.bool]
+    less_or_equal: pulumi.Input[_builtins.bool]
+    local: pulumi.Input[_builtins.bool]
+    major: pulumi.Input[_builtins.bool]
+    matches: pulumi.Input[_builtins.bool]
+    minor: pulumi.Input[_builtins.bool]
+    missing: pulumi.Input[_builtins.bool]
+    mss: pulumi.Input[_builtins.bool]
+    not_: pulumi.Input[_builtins.bool]
+    org: pulumi.Input[_builtins.bool]
+    password: pulumi.Input[_builtins.bool]
+    path: pulumi.Input[_builtins.bool]
+    path_segment: pulumi.Input[_builtins.bool]
+    port: pulumi.Input[_builtins.bool]
+    present: pulumi.Input[_builtins.bool]
+    protocol: pulumi.Input[_builtins.bool]
+    query_parameter: pulumi.Input[_builtins.bool]
+    query_string: pulumi.Input[_builtins.bool]
+    region_code: pulumi.Input[_builtins.bool]
+    region_name: pulumi.Input[_builtins.bool]
+    remote: pulumi.Input[_builtins.bool]
+    request: pulumi.Input[_builtins.bool]
+    response: pulumi.Input[_builtins.bool]
+    route_domain: pulumi.Input[_builtins.bool]
+    rtt: pulumi.Input[_builtins.bool]
+    scheme: pulumi.Input[_builtins.bool]
+    server_name: pulumi.Input[_builtins.bool]
+    ssl_cert: pulumi.Input[_builtins.bool]
+    ssl_client_hello: pulumi.Input[_builtins.bool]
+    ssl_extension: pulumi.Input[_builtins.bool]
+    ssl_server_handshake: pulumi.Input[_builtins.bool]
+    ssl_server_hello: pulumi.Input[_builtins.bool]
+    starts_with: pulumi.Input[_builtins.bool]
+    tcp: pulumi.Input[_builtins.bool]
+    text: pulumi.Input[_builtins.bool]
+    tm_name: pulumi.Input[_builtins.str]
+    unnamed_query_parameter: pulumi.Input[_builtins.bool]
+    user_agent_token: pulumi.Input[_builtins.bool]
+    username: pulumi.Input[_builtins.bool]
+    value: pulumi.Input[_builtins.bool]
+    values: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]
+    version: pulumi.Input[_builtins.bool]
+    vlan: pulumi.Input[_builtins.bool]
+    vlan_id: pulumi.Input[_builtins.bool]
 
 @pulumi.input_type
 class GetPolicyRuleConditionArgs:
     def __init__(__self__, *,
-                 address: _builtins.bool,
-                 all: _builtins.bool,
-                 app_service: _builtins.str,
-                 browser_type: _builtins.bool,
-                 browser_version: _builtins.bool,
-                 case_insensitive: _builtins.bool,
-                 case_sensitive: _builtins.bool,
-                 cipher: _builtins.bool,
-                 cipher_bits: _builtins.bool,
-                 client_ssl: _builtins.bool,
-                 code: _builtins.bool,
-                 common_name: _builtins.bool,
-                 contains: _builtins.bool,
-                 continent: _builtins.bool,
-                 country_code: _builtins.bool,
-                 country_name: _builtins.bool,
-                 cpu_usage: _builtins.bool,
-                 datagroup: _builtins.str,
-                 device_make: _builtins.bool,
-                 device_model: _builtins.bool,
-                 domain: _builtins.bool,
-                 ends_with: _builtins.bool,
-                 equals: _builtins.bool,
-                 expiry: _builtins.bool,
-                 extension: _builtins.bool,
-                 external: _builtins.bool,
-                 geoip: _builtins.bool,
-                 greater: _builtins.bool,
-                 greater_or_equal: _builtins.bool,
-                 host: _builtins.bool,
-                 http_basic_auth: _builtins.bool,
-                 http_cookie: _builtins.bool,
-                 http_header: _builtins.bool,
-                 http_host: _builtins.bool,
-                 http_method: _builtins.bool,
-                 http_referer: _builtins.bool,
-                 http_set_cookie: _builtins.bool,
-                 http_status: _builtins.bool,
-                 http_uri: _builtins.bool,
-                 http_user_agent: _builtins.bool,
-                 http_version: _builtins.bool,
-                 index: _builtins.int,
-                 internal: _builtins.bool,
-                 isp: _builtins.bool,
-                 last15secs: _builtins.bool,
-                 last1min: _builtins.bool,
-                 last5mins: _builtins.bool,
-                 less: _builtins.bool,
-                 less_or_equal: _builtins.bool,
-                 local: _builtins.bool,
-                 major: _builtins.bool,
-                 matches: _builtins.bool,
-                 minor: _builtins.bool,
-                 missing: _builtins.bool,
-                 mss: _builtins.bool,
-                 not_: _builtins.bool,
-                 org: _builtins.bool,
-                 password: _builtins.bool,
-                 path: _builtins.bool,
-                 path_segment: _builtins.bool,
-                 port: _builtins.bool,
-                 present: _builtins.bool,
-                 protocol: _builtins.bool,
-                 query_parameter: _builtins.bool,
-                 query_string: _builtins.bool,
-                 region_code: _builtins.bool,
-                 region_name: _builtins.bool,
-                 remote: _builtins.bool,
-                 request: _builtins.bool,
-                 response: _builtins.bool,
-                 route_domain: _builtins.bool,
-                 rtt: _builtins.bool,
-                 scheme: _builtins.bool,
-                 server_name: _builtins.bool,
-                 ssl_cert: _builtins.bool,
-                 ssl_client_hello: _builtins.bool,
-                 ssl_extension: _builtins.bool,
-                 ssl_server_handshake: _builtins.bool,
-                 ssl_server_hello: _builtins.bool,
-                 starts_with: _builtins.bool,
-                 tcp: _builtins.bool,
-                 text: _builtins.bool,
-                 tm_name: _builtins.str,
-                 unnamed_query_parameter: _builtins.bool,
-                 user_agent_token: _builtins.bool,
-                 username: _builtins.bool,
-                 value: _builtins.bool,
-                 values: Sequence[_builtins.str],
-                 version: _builtins.bool,
-                 vlan: _builtins.bool,
-                 vlan_id: _builtins.bool):
+                 address: pulumi.Input[_builtins.bool],
+                 all: pulumi.Input[_builtins.bool],
+                 app_service: pulumi.Input[_builtins.str],
+                 browser_type: pulumi.Input[_builtins.bool],
+                 browser_version: pulumi.Input[_builtins.bool],
+                 case_insensitive: pulumi.Input[_builtins.bool],
+                 case_sensitive: pulumi.Input[_builtins.bool],
+                 cipher: pulumi.Input[_builtins.bool],
+                 cipher_bits: pulumi.Input[_builtins.bool],
+                 client_ssl: pulumi.Input[_builtins.bool],
+                 code: pulumi.Input[_builtins.bool],
+                 common_name: pulumi.Input[_builtins.bool],
+                 contains: pulumi.Input[_builtins.bool],
+                 continent: pulumi.Input[_builtins.bool],
+                 country_code: pulumi.Input[_builtins.bool],
+                 country_name: pulumi.Input[_builtins.bool],
+                 cpu_usage: pulumi.Input[_builtins.bool],
+                 datagroup: pulumi.Input[_builtins.str],
+                 device_make: pulumi.Input[_builtins.bool],
+                 device_model: pulumi.Input[_builtins.bool],
+                 domain: pulumi.Input[_builtins.bool],
+                 ends_with: pulumi.Input[_builtins.bool],
+                 equals: pulumi.Input[_builtins.bool],
+                 expiry: pulumi.Input[_builtins.bool],
+                 extension: pulumi.Input[_builtins.bool],
+                 external: pulumi.Input[_builtins.bool],
+                 geoip: pulumi.Input[_builtins.bool],
+                 greater: pulumi.Input[_builtins.bool],
+                 greater_or_equal: pulumi.Input[_builtins.bool],
+                 host: pulumi.Input[_builtins.bool],
+                 http_basic_auth: pulumi.Input[_builtins.bool],
+                 http_cookie: pulumi.Input[_builtins.bool],
+                 http_header: pulumi.Input[_builtins.bool],
+                 http_host: pulumi.Input[_builtins.bool],
+                 http_method: pulumi.Input[_builtins.bool],
+                 http_referer: pulumi.Input[_builtins.bool],
+                 http_set_cookie: pulumi.Input[_builtins.bool],
+                 http_status: pulumi.Input[_builtins.bool],
+                 http_uri: pulumi.Input[_builtins.bool],
+                 http_user_agent: pulumi.Input[_builtins.bool],
+                 http_version: pulumi.Input[_builtins.bool],
+                 index: pulumi.Input[_builtins.int],
+                 internal: pulumi.Input[_builtins.bool],
+                 isp: pulumi.Input[_builtins.bool],
+                 last15secs: pulumi.Input[_builtins.bool],
+                 last1min: pulumi.Input[_builtins.bool],
+                 last5mins: pulumi.Input[_builtins.bool],
+                 less: pulumi.Input[_builtins.bool],
+                 less_or_equal: pulumi.Input[_builtins.bool],
+                 local: pulumi.Input[_builtins.bool],
+                 major: pulumi.Input[_builtins.bool],
+                 matches: pulumi.Input[_builtins.bool],
+                 minor: pulumi.Input[_builtins.bool],
+                 missing: pulumi.Input[_builtins.bool],
+                 mss: pulumi.Input[_builtins.bool],
+                 not_: pulumi.Input[_builtins.bool],
+                 org: pulumi.Input[_builtins.bool],
+                 password: pulumi.Input[_builtins.bool],
+                 path: pulumi.Input[_builtins.bool],
+                 path_segment: pulumi.Input[_builtins.bool],
+                 port: pulumi.Input[_builtins.bool],
+                 present: pulumi.Input[_builtins.bool],
+                 protocol: pulumi.Input[_builtins.bool],
+                 query_parameter: pulumi.Input[_builtins.bool],
+                 query_string: pulumi.Input[_builtins.bool],
+                 region_code: pulumi.Input[_builtins.bool],
+                 region_name: pulumi.Input[_builtins.bool],
+                 remote: pulumi.Input[_builtins.bool],
+                 request: pulumi.Input[_builtins.bool],
+                 response: pulumi.Input[_builtins.bool],
+                 route_domain: pulumi.Input[_builtins.bool],
+                 rtt: pulumi.Input[_builtins.bool],
+                 scheme: pulumi.Input[_builtins.bool],
+                 server_name: pulumi.Input[_builtins.bool],
+                 ssl_cert: pulumi.Input[_builtins.bool],
+                 ssl_client_hello: pulumi.Input[_builtins.bool],
+                 ssl_extension: pulumi.Input[_builtins.bool],
+                 ssl_server_handshake: pulumi.Input[_builtins.bool],
+                 ssl_server_hello: pulumi.Input[_builtins.bool],
+                 starts_with: pulumi.Input[_builtins.bool],
+                 tcp: pulumi.Input[_builtins.bool],
+                 text: pulumi.Input[_builtins.bool],
+                 tm_name: pulumi.Input[_builtins.str],
+                 unnamed_query_parameter: pulumi.Input[_builtins.bool],
+                 user_agent_token: pulumi.Input[_builtins.bool],
+                 username: pulumi.Input[_builtins.bool],
+                 value: pulumi.Input[_builtins.bool],
+                 values: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]],
+                 version: pulumi.Input[_builtins.bool],
+                 vlan: pulumi.Input[_builtins.bool],
+                 vlan_id: pulumi.Input[_builtins.bool]):
         pulumi.set(__self__, "address", address)
         pulumi.set(__self__, "all", all)
         pulumi.set(__self__, "app_service", app_service)
@@ -5361,821 +5361,821 @@ class GetPolicyRuleConditionArgs:
 
     @_builtins.property
     @pulumi.getter
-    def address(self) -> _builtins.bool:
+    def address(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "address")
 
     @address.setter
-    def address(self, value: _builtins.bool):
+    def address(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "address", value)
 
     @_builtins.property
     @pulumi.getter
-    def all(self) -> _builtins.bool:
+    def all(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "all")
 
     @all.setter
-    def all(self, value: _builtins.bool):
+    def all(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "all", value)
 
     @_builtins.property
     @pulumi.getter(name="appService")
-    def app_service(self) -> _builtins.str:
+    def app_service(self) -> pulumi.Input[_builtins.str]:
         return pulumi.get(self, "app_service")
 
     @app_service.setter
-    def app_service(self, value: _builtins.str):
+    def app_service(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "app_service", value)
 
     @_builtins.property
     @pulumi.getter(name="browserType")
-    def browser_type(self) -> _builtins.bool:
+    def browser_type(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "browser_type")
 
     @browser_type.setter
-    def browser_type(self, value: _builtins.bool):
+    def browser_type(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "browser_type", value)
 
     @_builtins.property
     @pulumi.getter(name="browserVersion")
-    def browser_version(self) -> _builtins.bool:
+    def browser_version(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "browser_version")
 
     @browser_version.setter
-    def browser_version(self, value: _builtins.bool):
+    def browser_version(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "browser_version", value)
 
     @_builtins.property
     @pulumi.getter(name="caseInsensitive")
-    def case_insensitive(self) -> _builtins.bool:
+    def case_insensitive(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "case_insensitive")
 
     @case_insensitive.setter
-    def case_insensitive(self, value: _builtins.bool):
+    def case_insensitive(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "case_insensitive", value)
 
     @_builtins.property
     @pulumi.getter(name="caseSensitive")
-    def case_sensitive(self) -> _builtins.bool:
+    def case_sensitive(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "case_sensitive")
 
     @case_sensitive.setter
-    def case_sensitive(self, value: _builtins.bool):
+    def case_sensitive(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "case_sensitive", value)
 
     @_builtins.property
     @pulumi.getter
-    def cipher(self) -> _builtins.bool:
+    def cipher(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "cipher")
 
     @cipher.setter
-    def cipher(self, value: _builtins.bool):
+    def cipher(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "cipher", value)
 
     @_builtins.property
     @pulumi.getter(name="cipherBits")
-    def cipher_bits(self) -> _builtins.bool:
+    def cipher_bits(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "cipher_bits")
 
     @cipher_bits.setter
-    def cipher_bits(self, value: _builtins.bool):
+    def cipher_bits(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "cipher_bits", value)
 
     @_builtins.property
     @pulumi.getter(name="clientSsl")
-    def client_ssl(self) -> _builtins.bool:
+    def client_ssl(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "client_ssl")
 
     @client_ssl.setter
-    def client_ssl(self, value: _builtins.bool):
+    def client_ssl(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "client_ssl", value)
 
     @_builtins.property
     @pulumi.getter
-    def code(self) -> _builtins.bool:
+    def code(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "code")
 
     @code.setter
-    def code(self, value: _builtins.bool):
+    def code(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "code", value)
 
     @_builtins.property
     @pulumi.getter(name="commonName")
-    def common_name(self) -> _builtins.bool:
+    def common_name(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "common_name")
 
     @common_name.setter
-    def common_name(self, value: _builtins.bool):
+    def common_name(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "common_name", value)
 
     @_builtins.property
     @pulumi.getter
-    def contains(self) -> _builtins.bool:
+    def contains(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "contains")
 
     @contains.setter
-    def contains(self, value: _builtins.bool):
+    def contains(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "contains", value)
 
     @_builtins.property
     @pulumi.getter
-    def continent(self) -> _builtins.bool:
+    def continent(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "continent")
 
     @continent.setter
-    def continent(self, value: _builtins.bool):
+    def continent(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "continent", value)
 
     @_builtins.property
     @pulumi.getter(name="countryCode")
-    def country_code(self) -> _builtins.bool:
+    def country_code(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "country_code")
 
     @country_code.setter
-    def country_code(self, value: _builtins.bool):
+    def country_code(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "country_code", value)
 
     @_builtins.property
     @pulumi.getter(name="countryName")
-    def country_name(self) -> _builtins.bool:
+    def country_name(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "country_name")
 
     @country_name.setter
-    def country_name(self, value: _builtins.bool):
+    def country_name(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "country_name", value)
 
     @_builtins.property
     @pulumi.getter(name="cpuUsage")
-    def cpu_usage(self) -> _builtins.bool:
+    def cpu_usage(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "cpu_usage")
 
     @cpu_usage.setter
-    def cpu_usage(self, value: _builtins.bool):
+    def cpu_usage(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "cpu_usage", value)
 
     @_builtins.property
     @pulumi.getter
-    def datagroup(self) -> _builtins.str:
+    def datagroup(self) -> pulumi.Input[_builtins.str]:
         return pulumi.get(self, "datagroup")
 
     @datagroup.setter
-    def datagroup(self, value: _builtins.str):
+    def datagroup(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "datagroup", value)
 
     @_builtins.property
     @pulumi.getter(name="deviceMake")
-    def device_make(self) -> _builtins.bool:
+    def device_make(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "device_make")
 
     @device_make.setter
-    def device_make(self, value: _builtins.bool):
+    def device_make(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "device_make", value)
 
     @_builtins.property
     @pulumi.getter(name="deviceModel")
-    def device_model(self) -> _builtins.bool:
+    def device_model(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "device_model")
 
     @device_model.setter
-    def device_model(self, value: _builtins.bool):
+    def device_model(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "device_model", value)
 
     @_builtins.property
     @pulumi.getter
-    def domain(self) -> _builtins.bool:
+    def domain(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "domain")
 
     @domain.setter
-    def domain(self, value: _builtins.bool):
+    def domain(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "domain", value)
 
     @_builtins.property
     @pulumi.getter(name="endsWith")
-    def ends_with(self) -> _builtins.bool:
+    def ends_with(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "ends_with")
 
     @ends_with.setter
-    def ends_with(self, value: _builtins.bool):
+    def ends_with(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "ends_with", value)
 
     @_builtins.property
     @pulumi.getter
-    def equals(self) -> _builtins.bool:
+    def equals(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "equals")
 
     @equals.setter
-    def equals(self, value: _builtins.bool):
+    def equals(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "equals", value)
 
     @_builtins.property
     @pulumi.getter
-    def expiry(self) -> _builtins.bool:
+    def expiry(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "expiry")
 
     @expiry.setter
-    def expiry(self, value: _builtins.bool):
+    def expiry(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "expiry", value)
 
     @_builtins.property
     @pulumi.getter
-    def extension(self) -> _builtins.bool:
+    def extension(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "extension")
 
     @extension.setter
-    def extension(self, value: _builtins.bool):
+    def extension(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "extension", value)
 
     @_builtins.property
     @pulumi.getter
-    def external(self) -> _builtins.bool:
+    def external(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "external")
 
     @external.setter
-    def external(self, value: _builtins.bool):
+    def external(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "external", value)
 
     @_builtins.property
     @pulumi.getter
-    def geoip(self) -> _builtins.bool:
+    def geoip(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "geoip")
 
     @geoip.setter
-    def geoip(self, value: _builtins.bool):
+    def geoip(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "geoip", value)
 
     @_builtins.property
     @pulumi.getter
-    def greater(self) -> _builtins.bool:
+    def greater(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "greater")
 
     @greater.setter
-    def greater(self, value: _builtins.bool):
+    def greater(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "greater", value)
 
     @_builtins.property
     @pulumi.getter(name="greaterOrEqual")
-    def greater_or_equal(self) -> _builtins.bool:
+    def greater_or_equal(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "greater_or_equal")
 
     @greater_or_equal.setter
-    def greater_or_equal(self, value: _builtins.bool):
+    def greater_or_equal(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "greater_or_equal", value)
 
     @_builtins.property
     @pulumi.getter
-    def host(self) -> _builtins.bool:
+    def host(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "host")
 
     @host.setter
-    def host(self, value: _builtins.bool):
+    def host(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "host", value)
 
     @_builtins.property
     @pulumi.getter(name="httpBasicAuth")
-    def http_basic_auth(self) -> _builtins.bool:
+    def http_basic_auth(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "http_basic_auth")
 
     @http_basic_auth.setter
-    def http_basic_auth(self, value: _builtins.bool):
+    def http_basic_auth(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "http_basic_auth", value)
 
     @_builtins.property
     @pulumi.getter(name="httpCookie")
-    def http_cookie(self) -> _builtins.bool:
+    def http_cookie(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "http_cookie")
 
     @http_cookie.setter
-    def http_cookie(self, value: _builtins.bool):
+    def http_cookie(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "http_cookie", value)
 
     @_builtins.property
     @pulumi.getter(name="httpHeader")
-    def http_header(self) -> _builtins.bool:
+    def http_header(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "http_header")
 
     @http_header.setter
-    def http_header(self, value: _builtins.bool):
+    def http_header(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "http_header", value)
 
     @_builtins.property
     @pulumi.getter(name="httpHost")
-    def http_host(self) -> _builtins.bool:
+    def http_host(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "http_host")
 
     @http_host.setter
-    def http_host(self, value: _builtins.bool):
+    def http_host(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "http_host", value)
 
     @_builtins.property
     @pulumi.getter(name="httpMethod")
-    def http_method(self) -> _builtins.bool:
+    def http_method(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "http_method")
 
     @http_method.setter
-    def http_method(self, value: _builtins.bool):
+    def http_method(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "http_method", value)
 
     @_builtins.property
     @pulumi.getter(name="httpReferer")
-    def http_referer(self) -> _builtins.bool:
+    def http_referer(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "http_referer")
 
     @http_referer.setter
-    def http_referer(self, value: _builtins.bool):
+    def http_referer(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "http_referer", value)
 
     @_builtins.property
     @pulumi.getter(name="httpSetCookie")
-    def http_set_cookie(self) -> _builtins.bool:
+    def http_set_cookie(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "http_set_cookie")
 
     @http_set_cookie.setter
-    def http_set_cookie(self, value: _builtins.bool):
+    def http_set_cookie(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "http_set_cookie", value)
 
     @_builtins.property
     @pulumi.getter(name="httpStatus")
-    def http_status(self) -> _builtins.bool:
+    def http_status(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "http_status")
 
     @http_status.setter
-    def http_status(self, value: _builtins.bool):
+    def http_status(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "http_status", value)
 
     @_builtins.property
     @pulumi.getter(name="httpUri")
-    def http_uri(self) -> _builtins.bool:
+    def http_uri(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "http_uri")
 
     @http_uri.setter
-    def http_uri(self, value: _builtins.bool):
+    def http_uri(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "http_uri", value)
 
     @_builtins.property
     @pulumi.getter(name="httpUserAgent")
-    def http_user_agent(self) -> _builtins.bool:
+    def http_user_agent(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "http_user_agent")
 
     @http_user_agent.setter
-    def http_user_agent(self, value: _builtins.bool):
+    def http_user_agent(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "http_user_agent", value)
 
     @_builtins.property
     @pulumi.getter(name="httpVersion")
-    def http_version(self) -> _builtins.bool:
+    def http_version(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "http_version")
 
     @http_version.setter
-    def http_version(self, value: _builtins.bool):
+    def http_version(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "http_version", value)
 
     @_builtins.property
     @pulumi.getter
-    def index(self) -> _builtins.int:
+    def index(self) -> pulumi.Input[_builtins.int]:
         return pulumi.get(self, "index")
 
     @index.setter
-    def index(self, value: _builtins.int):
+    def index(self, value: pulumi.Input[_builtins.int]):
         pulumi.set(self, "index", value)
 
     @_builtins.property
     @pulumi.getter
-    def internal(self) -> _builtins.bool:
+    def internal(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "internal")
 
     @internal.setter
-    def internal(self, value: _builtins.bool):
+    def internal(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "internal", value)
 
     @_builtins.property
     @pulumi.getter
-    def isp(self) -> _builtins.bool:
+    def isp(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "isp")
 
     @isp.setter
-    def isp(self, value: _builtins.bool):
+    def isp(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "isp", value)
 
     @_builtins.property
     @pulumi.getter
-    def last15secs(self) -> _builtins.bool:
+    def last15secs(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "last15secs")
 
     @last15secs.setter
-    def last15secs(self, value: _builtins.bool):
+    def last15secs(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "last15secs", value)
 
     @_builtins.property
     @pulumi.getter
-    def last1min(self) -> _builtins.bool:
+    def last1min(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "last1min")
 
     @last1min.setter
-    def last1min(self, value: _builtins.bool):
+    def last1min(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "last1min", value)
 
     @_builtins.property
     @pulumi.getter
-    def last5mins(self) -> _builtins.bool:
+    def last5mins(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "last5mins")
 
     @last5mins.setter
-    def last5mins(self, value: _builtins.bool):
+    def last5mins(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "last5mins", value)
 
     @_builtins.property
     @pulumi.getter
-    def less(self) -> _builtins.bool:
+    def less(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "less")
 
     @less.setter
-    def less(self, value: _builtins.bool):
+    def less(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "less", value)
 
     @_builtins.property
     @pulumi.getter(name="lessOrEqual")
-    def less_or_equal(self) -> _builtins.bool:
+    def less_or_equal(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "less_or_equal")
 
     @less_or_equal.setter
-    def less_or_equal(self, value: _builtins.bool):
+    def less_or_equal(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "less_or_equal", value)
 
     @_builtins.property
     @pulumi.getter
-    def local(self) -> _builtins.bool:
+    def local(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "local")
 
     @local.setter
-    def local(self, value: _builtins.bool):
+    def local(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "local", value)
 
     @_builtins.property
     @pulumi.getter
-    def major(self) -> _builtins.bool:
+    def major(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "major")
 
     @major.setter
-    def major(self, value: _builtins.bool):
+    def major(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "major", value)
 
     @_builtins.property
     @pulumi.getter
-    def matches(self) -> _builtins.bool:
+    def matches(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "matches")
 
     @matches.setter
-    def matches(self, value: _builtins.bool):
+    def matches(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "matches", value)
 
     @_builtins.property
     @pulumi.getter
-    def minor(self) -> _builtins.bool:
+    def minor(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "minor")
 
     @minor.setter
-    def minor(self, value: _builtins.bool):
+    def minor(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "minor", value)
 
     @_builtins.property
     @pulumi.getter
-    def missing(self) -> _builtins.bool:
+    def missing(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "missing")
 
     @missing.setter
-    def missing(self, value: _builtins.bool):
+    def missing(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "missing", value)
 
     @_builtins.property
     @pulumi.getter
-    def mss(self) -> _builtins.bool:
+    def mss(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "mss")
 
     @mss.setter
-    def mss(self, value: _builtins.bool):
+    def mss(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "mss", value)
 
     @_builtins.property
     @pulumi.getter(name="not")
-    def not_(self) -> _builtins.bool:
+    def not_(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "not_")
 
     @not_.setter
-    def not_(self, value: _builtins.bool):
+    def not_(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "not_", value)
 
     @_builtins.property
     @pulumi.getter
-    def org(self) -> _builtins.bool:
+    def org(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "org")
 
     @org.setter
-    def org(self, value: _builtins.bool):
+    def org(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "org", value)
 
     @_builtins.property
     @pulumi.getter
-    def password(self) -> _builtins.bool:
+    def password(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "password")
 
     @password.setter
-    def password(self, value: _builtins.bool):
+    def password(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "password", value)
 
     @_builtins.property
     @pulumi.getter
-    def path(self) -> _builtins.bool:
+    def path(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "path")
 
     @path.setter
-    def path(self, value: _builtins.bool):
+    def path(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "path", value)
 
     @_builtins.property
     @pulumi.getter(name="pathSegment")
-    def path_segment(self) -> _builtins.bool:
+    def path_segment(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "path_segment")
 
     @path_segment.setter
-    def path_segment(self, value: _builtins.bool):
+    def path_segment(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "path_segment", value)
 
     @_builtins.property
     @pulumi.getter
-    def port(self) -> _builtins.bool:
+    def port(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "port")
 
     @port.setter
-    def port(self, value: _builtins.bool):
+    def port(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "port", value)
 
     @_builtins.property
     @pulumi.getter
-    def present(self) -> _builtins.bool:
+    def present(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "present")
 
     @present.setter
-    def present(self, value: _builtins.bool):
+    def present(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "present", value)
 
     @_builtins.property
     @pulumi.getter
-    def protocol(self) -> _builtins.bool:
+    def protocol(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "protocol")
 
     @protocol.setter
-    def protocol(self, value: _builtins.bool):
+    def protocol(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "protocol", value)
 
     @_builtins.property
     @pulumi.getter(name="queryParameter")
-    def query_parameter(self) -> _builtins.bool:
+    def query_parameter(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "query_parameter")
 
     @query_parameter.setter
-    def query_parameter(self, value: _builtins.bool):
+    def query_parameter(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "query_parameter", value)
 
     @_builtins.property
     @pulumi.getter(name="queryString")
-    def query_string(self) -> _builtins.bool:
+    def query_string(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "query_string")
 
     @query_string.setter
-    def query_string(self, value: _builtins.bool):
+    def query_string(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "query_string", value)
 
     @_builtins.property
     @pulumi.getter(name="regionCode")
-    def region_code(self) -> _builtins.bool:
+    def region_code(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "region_code")
 
     @region_code.setter
-    def region_code(self, value: _builtins.bool):
+    def region_code(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "region_code", value)
 
     @_builtins.property
     @pulumi.getter(name="regionName")
-    def region_name(self) -> _builtins.bool:
+    def region_name(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "region_name")
 
     @region_name.setter
-    def region_name(self, value: _builtins.bool):
+    def region_name(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "region_name", value)
 
     @_builtins.property
     @pulumi.getter
-    def remote(self) -> _builtins.bool:
+    def remote(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "remote")
 
     @remote.setter
-    def remote(self, value: _builtins.bool):
+    def remote(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "remote", value)
 
     @_builtins.property
     @pulumi.getter
-    def request(self) -> _builtins.bool:
+    def request(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "request")
 
     @request.setter
-    def request(self, value: _builtins.bool):
+    def request(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "request", value)
 
     @_builtins.property
     @pulumi.getter
-    def response(self) -> _builtins.bool:
+    def response(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "response")
 
     @response.setter
-    def response(self, value: _builtins.bool):
+    def response(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "response", value)
 
     @_builtins.property
     @pulumi.getter(name="routeDomain")
-    def route_domain(self) -> _builtins.bool:
+    def route_domain(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "route_domain")
 
     @route_domain.setter
-    def route_domain(self, value: _builtins.bool):
+    def route_domain(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "route_domain", value)
 
     @_builtins.property
     @pulumi.getter
-    def rtt(self) -> _builtins.bool:
+    def rtt(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "rtt")
 
     @rtt.setter
-    def rtt(self, value: _builtins.bool):
+    def rtt(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "rtt", value)
 
     @_builtins.property
     @pulumi.getter
-    def scheme(self) -> _builtins.bool:
+    def scheme(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "scheme")
 
     @scheme.setter
-    def scheme(self, value: _builtins.bool):
+    def scheme(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "scheme", value)
 
     @_builtins.property
     @pulumi.getter(name="serverName")
-    def server_name(self) -> _builtins.bool:
+    def server_name(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "server_name")
 
     @server_name.setter
-    def server_name(self, value: _builtins.bool):
+    def server_name(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "server_name", value)
 
     @_builtins.property
     @pulumi.getter(name="sslCert")
-    def ssl_cert(self) -> _builtins.bool:
+    def ssl_cert(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "ssl_cert")
 
     @ssl_cert.setter
-    def ssl_cert(self, value: _builtins.bool):
+    def ssl_cert(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "ssl_cert", value)
 
     @_builtins.property
     @pulumi.getter(name="sslClientHello")
-    def ssl_client_hello(self) -> _builtins.bool:
+    def ssl_client_hello(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "ssl_client_hello")
 
     @ssl_client_hello.setter
-    def ssl_client_hello(self, value: _builtins.bool):
+    def ssl_client_hello(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "ssl_client_hello", value)
 
     @_builtins.property
     @pulumi.getter(name="sslExtension")
-    def ssl_extension(self) -> _builtins.bool:
+    def ssl_extension(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "ssl_extension")
 
     @ssl_extension.setter
-    def ssl_extension(self, value: _builtins.bool):
+    def ssl_extension(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "ssl_extension", value)
 
     @_builtins.property
     @pulumi.getter(name="sslServerHandshake")
-    def ssl_server_handshake(self) -> _builtins.bool:
+    def ssl_server_handshake(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "ssl_server_handshake")
 
     @ssl_server_handshake.setter
-    def ssl_server_handshake(self, value: _builtins.bool):
+    def ssl_server_handshake(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "ssl_server_handshake", value)
 
     @_builtins.property
     @pulumi.getter(name="sslServerHello")
-    def ssl_server_hello(self) -> _builtins.bool:
+    def ssl_server_hello(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "ssl_server_hello")
 
     @ssl_server_hello.setter
-    def ssl_server_hello(self, value: _builtins.bool):
+    def ssl_server_hello(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "ssl_server_hello", value)
 
     @_builtins.property
     @pulumi.getter(name="startsWith")
-    def starts_with(self) -> _builtins.bool:
+    def starts_with(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "starts_with")
 
     @starts_with.setter
-    def starts_with(self, value: _builtins.bool):
+    def starts_with(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "starts_with", value)
 
     @_builtins.property
     @pulumi.getter
-    def tcp(self) -> _builtins.bool:
+    def tcp(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "tcp")
 
     @tcp.setter
-    def tcp(self, value: _builtins.bool):
+    def tcp(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "tcp", value)
 
     @_builtins.property
     @pulumi.getter
-    def text(self) -> _builtins.bool:
+    def text(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "text")
 
     @text.setter
-    def text(self, value: _builtins.bool):
+    def text(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "text", value)
 
     @_builtins.property
     @pulumi.getter(name="tmName")
-    def tm_name(self) -> _builtins.str:
+    def tm_name(self) -> pulumi.Input[_builtins.str]:
         return pulumi.get(self, "tm_name")
 
     @tm_name.setter
-    def tm_name(self, value: _builtins.str):
+    def tm_name(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "tm_name", value)
 
     @_builtins.property
     @pulumi.getter(name="unnamedQueryParameter")
-    def unnamed_query_parameter(self) -> _builtins.bool:
+    def unnamed_query_parameter(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "unnamed_query_parameter")
 
     @unnamed_query_parameter.setter
-    def unnamed_query_parameter(self, value: _builtins.bool):
+    def unnamed_query_parameter(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "unnamed_query_parameter", value)
 
     @_builtins.property
     @pulumi.getter(name="userAgentToken")
-    def user_agent_token(self) -> _builtins.bool:
+    def user_agent_token(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "user_agent_token")
 
     @user_agent_token.setter
-    def user_agent_token(self, value: _builtins.bool):
+    def user_agent_token(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "user_agent_token", value)
 
     @_builtins.property
     @pulumi.getter
-    def username(self) -> _builtins.bool:
+    def username(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "username")
 
     @username.setter
-    def username(self, value: _builtins.bool):
+    def username(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "username", value)
 
     @_builtins.property
     @pulumi.getter
-    def value(self) -> _builtins.bool:
+    def value(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "value")
 
     @value.setter
-    def value(self, value: _builtins.bool):
+    def value(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "value", value)
 
     @_builtins.property
     @pulumi.getter
-    def values(self) -> Sequence[_builtins.str]:
+    def values(self) -> pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]:
         return pulumi.get(self, "values")
 
     @values.setter
-    def values(self, value: Sequence[_builtins.str]):
+    def values(self, value: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]):
         pulumi.set(self, "values", value)
 
     @_builtins.property
     @pulumi.getter
-    def version(self) -> _builtins.bool:
+    def version(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "version")
 
     @version.setter
-    def version(self, value: _builtins.bool):
+    def version(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "version", value)
 
     @_builtins.property
     @pulumi.getter
-    def vlan(self) -> _builtins.bool:
+    def vlan(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "vlan")
 
     @vlan.setter
-    def vlan(self, value: _builtins.bool):
+    def vlan(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "vlan", value)
 
     @_builtins.property
     @pulumi.getter(name="vlanId")
-    def vlan_id(self) -> _builtins.bool:
+    def vlan_id(self) -> pulumi.Input[_builtins.bool]:
         return pulumi.get(self, "vlan_id")
 
     @vlan_id.setter
-    def vlan_id(self, value: _builtins.bool):
+    def vlan_id(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "vlan_id", value)
 
 

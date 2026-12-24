@@ -142,7 +142,7 @@ def get_waf_pb_suggestions(minimum_learning_score: Optional[_builtins.int] = Non
         policy_name=pulumi.get(__ret__, 'policy_name'))
 def get_waf_pb_suggestions_output(minimum_learning_score: pulumi.Input[Optional[_builtins.int]] = None,
                                   partition: pulumi.Input[Optional[_builtins.str]] = None,
-                                  policy_id: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                  policy_id: pulumi.Input[Optional[_builtins.str]] = None,
                                   policy_name: pulumi.Input[Optional[_builtins.str]] = None,
                                   opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetWafPbSuggestionsResult]:
     """

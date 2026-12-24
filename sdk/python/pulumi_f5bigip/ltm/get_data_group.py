@@ -133,8 +133,8 @@ def get_data_group(name: Optional[_builtins.str] = None,
         type=pulumi.get(__ret__, 'type'))
 def get_data_group_output(name: pulumi.Input[Optional[_builtins.str]] = None,
                           partition: pulumi.Input[Optional[_builtins.str]] = None,
-                          records: pulumi.Input[Optional[Optional[Sequence[Union['GetDataGroupRecordArgs', 'GetDataGroupRecordArgsDict', 'outputs.GetDataGroupRecordResult']]]]] = None,
-                          type: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                          records: pulumi.Input[Optional[Sequence[pulumi.Input[Union['GetDataGroupRecordArgs', 'GetDataGroupRecordArgsDict', 'outputs.GetDataGroupRecordResult']]]]] = None,
+                          type: pulumi.Input[Optional[_builtins.str]] = None,
                           opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetDataGroupResult]:
     """
     Use this data source (`ltm.DataGroup`) to get the data group details available on BIG-IP
